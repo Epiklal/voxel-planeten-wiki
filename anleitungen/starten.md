@@ -2,7 +2,7 @@
 
 Das Spiel braucht keine Installation:
 
-1. Die ZIP-Datei für dein System herunterladen (Windows oder Linux) und entpacken.
+1. Die ZIP-Datei für dein System von [exogridindustry.com](https://exogridindustry.com) herunterladen (Windows oder Linux) und entpacken.
 2. Starten: unter Windows **ExoGrid-Industry.exe** doppelklicken, unter Linux **ExoGrid-Industry**.
 3. Im Hauptmenü **Einzelspieler** wählen, eine neue Welt anlegen und losspielen.
 

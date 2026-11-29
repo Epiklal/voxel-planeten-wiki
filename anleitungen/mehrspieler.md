@@ -22,11 +22,13 @@ Jeder Name kann nur einmal gleichzeitig spielen (Name im Mehrspieler-Menü).
 
 **Passwort**: Jeder Name gehört dem, der ihn zuerst mit Passwort benutzt – sonst könnte jeder unter deinem Namen beitreten und an dein Inventar, Geld und deinen Rang.
 
-- Beim ersten Beitreten mit einem Namen tippst du im Mehrspieler-Menü unter dem Namen ein Passwort ein (mindestens 8 Zeichen). Damit ist der Name auf diesem Server an das Passwort gebunden. Spieler aus alten Welten ohne Passwort werden beim nächsten Beitreten genauso gebunden.
+- Beim ersten Beitreten mit einem Namen tippst du im Mehrspieler-Menü unter dem Namen ein Passwort ein (mindestens 8 Zeichen). Damit ist der Name auf diesem Server an das Passwort gebunden. Hat ein Name schon einen Spielstand, Rang oder ein Konto, aber noch kein Passwort (alte Welten, Rang per Konsole vergeben), muss ein Admin ihn erst mit `/freigeben Kim` für 30 Minuten freigeben – sonst bekäme ihn, wer zuerst kommt.
 - Spielst du denselben Namen auf mehreren Rechnern (z. B. Hauptrechner, Laptop und Windows-PC): Auf jedem Rechner einmal dasselbe Passwort eintippen. Danach merkt sich der Rechner den Schlüssel (in `anmeldung.txt` im Spielstand-Ordner, nicht das Passwort selbst), und das Feld darf leer bleiben – es zeigt "gespeichert".
 - Falsches Passwort: Der Server lehnt ab und das Menü sagt es. Nach 5 falschen Versuchen für einen Namen von einer Adresse muss man dort 30 Sekunden warten (wer von woanders kommt, etwa du selbst, ist davon nicht ausgesperrt).
 - Der Rechner merkt sich auch, welcher Server zu welcher Anmeldung gehört (`server-anmeldungen.txt` daneben). Fragt ein anderer Server mit der Anmeldung eines bekannten Servers nach (so könnte er sich mit deinem Namen dort einloggen), bricht das Spiel ab: "Dieser Server benutzt die Anmeldung von …". Ist es wirklich derselbe Server (z. B. über eine andere Adresse), hilft im Menü "Trotzdem beitreten".
-- Passwort vergessen? Ein Admin löscht es mit `/passwortlöschen Kim` (in der Server-Konsole ohne `/`); beim nächsten Beitreten legt Kim ein neues fest.
+- Passwort vergessen? Ein Admin löscht es mit `/passwortlöschen Kim` (in der Server-Konsole ohne `/`); in den nächsten 30 Minuten legt Kim ein neues fest.
+- **Mit Steam** braucht es kein Passwort – bei Steam-Freunden und auf eigenen Servern: Steam weist dein Konto aus, und der Name gehört beim ersten Mal deinem Steam-Konto (`steamkonten.txt` im Weltordner). Ein anderes Steam-Konto bekommt ihn nicht, und ohne Steam (nur mit einem Passwort) auch niemand. Hat der Name schon ein Passwort, fragt das Spiel einmal danach, danach reicht Steam. Ein Admin kann den Namen mit `/freigeben` für 30 Minuten an jemand anderen weitergeben. Eigene Server prüfen das Steam-Konto über die Prüfstelle auf dem Update-Server (`…/exogrid/steam-pruefen`, abschalten mit `EXOGRID_STEAM_PRUEFSTELLE=aus`). Geht das gerade nicht, fragt das Spiel wie ohne Steam nach dem Passwort.
+- Die Verbindung zum Server ist verschlüsselt, und die Anmeldung gilt nur für genau diese Verbindung: Ein fremder Server kann sie nicht an einen anderen weiterreichen.
 - Die eigene Welt (Einzelspieler und der Gastgeber selbst) braucht kein Passwort.
 - Der Server speichert keine Passwörter, nur einen öffentlichen Schlüssel je Name (`passwoerter.txt` im Weltordner). Das Passwort verlässt nie deinen Rechner.
 
@@ -143,3 +145,16 @@ ExoGrid-Industry-Verwalter --zugriff öffentlich --passwort geheim123 --https
 Diese Angaben merkt sich der Verwalter in `verwalter.json` (auch `--web-port`, `--kein-https`); nur für diesen Start gelten `--einrichten`, `--ordner` (Datenordner), `--server` (anderes Server-Programm) und `--kein-browser`. Ohne Passwort ist das Dashboard nur auf dem eigenen Rechner erreichbar. `--help` zeigt alles. Daten liegen unter `~/.local/share/voxel-planeten/server-verwalter` (Windows: `%APPDATA%\voxel-planeten\server-verwalter`) mit `welten/` und `sicherungen/`. Strg+C speichert die Welt, stoppt den Server und beendet den Verwalter (zweimal Strg+C: sofort). Ports: TCP 25610 fürs Dashboard, dazu wie oben TCP 25600 fürs Spiel.
 
 Was übers Netz geht: Jeder Client erzeugt das Gelände selbst aus dem Seed. Der Server schickt nur veränderte Chunks (pro Region von 512 × 512 m, sobald man in die Nähe kommt), Blockänderungen, die Spielzeit und 20-mal pro Sekunde die Positionen der anderen. Die Bewegung rechnet jeder Client selbst; Blockänderungen prüft der Server (Reichweite, Grundgestein, Platz frei).
+
+## Server in AMP (CubeCoders)
+
+Für Hoster mit dem Panel AMP liegt im Ordner `amp/` eine fertige Vorlage für AMPs „Generic“-Modul (`exogrid.kvp`, `exogridconfig.json`, `exogridmetaconfig.json`, `exogridports.json`, `exogridupdates.json`). Damit kann man in AMP eine Instanz „ExoGrid Industry“ anlegen und muss nichts von Hand einrichten:
+
+- **Aktualisieren** lädt das Server-Paket für Windows oder Linux vom Update-Server und entpackt es.
+- **Einstellungen** in AMP: Weltordner, Servername, Spielerzahl, Teamgröße und für neue Welten Seed, Spielmodus, Schwierigkeit, Regel beim Tod, Welttyp und Startort. Port und IP gibt AMP vor (`--port`, `--ip`).
+- **Konsole**: AMP erkennt, wann der Server bereit ist, wer beitritt, wer geht und was im Chat steht. Stoppen schickt `stop`, die Welt wird gespeichert.
+- Ports: TCP 25600 fürs Spiel, UDP 25601 für die Suche im Heimnetz.
+
+Einbinden: entweder die Dateien als Pull Request an das öffentliche Repo `CubeCoders/AMPTemplates` schicken (dann steht ExoGrid bei allen AMP-Nutzern in der Liste) oder in ein eigenes öffentliches Repo mit `manifest.json` legen und in AMP unter „Configuration Repositories“ eintragen.
+
+Auch ohne AMP gilt: Der Server speichert beim Beenden per SIGTERM (Docker, systemd, Hosting-Panels) genauso wie mit Strg+C oder `stop`.
