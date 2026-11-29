@@ -6,7 +6,7 @@
 |---|---|
 | Art | fester Block |
 | Abbauen | 1,5 s |
-| Gibt es auf | [Ceres](../himmelskoerper/ceres.md), [Pluto](../himmelskoerper/pluto.md), [Eris](../himmelskoerper/eris.md), [Haumea](../himmelskoerper/haumea.md), [Makemake](../himmelskoerper/makemake.md), [Gonggong](../himmelskoerper/gonggong.md), [Quaoar](../himmelskoerper/quaoar.md), [Orcus](../himmelskoerper/orcus.md), [Europa](../himmelskoerper/europa.md), [Ganymed](../himmelskoerper/ganymed.md), [Kallisto](../himmelskoerper/kallisto.md), [Mimas](../himmelskoerper/mimas.md) und 34 weitere |
+| Gibt es auf | [Ceres](../himmelskoerper/ceres.md), [Pluto](../himmelskoerper/pluto.md), [Eris](../himmelskoerper/eris.md), [Haumea](../himmelskoerper/haumea.md), [Makemake](../himmelskoerper/makemake.md), [Gonggong](../himmelskoerper/gonggong.md), [Quaoar](../himmelskoerper/quaoar.md), [Orcus](../himmelskoerper/orcus.md), [Europa](../himmelskoerper/europa.md), [Ganymed](../himmelskoerper/ganymed.md), [Kallisto](../himmelskoerper/kallisto.md), [Mimas](../himmelskoerper/mimas.md) und 50 weitere |
 
 ## Im Ofen
 

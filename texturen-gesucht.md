@@ -1,6 +1,6 @@
 # Texturen gesucht
 
-Viele Texturen in ExoGrid Industry sind noch mit KI erstellt. Wir wollen sie nach und nach durch gemalte Pixel-Texturen ersetzen und dabei auf die Community hören: Von 2188 Texturen sind noch 2188 mit KI gemacht.
+Viele Texturen in ExoGrid Industry sind noch mit KI erstellt. Wir wollen sie nach und nach durch gemalte Pixel-Texturen ersetzen und dabei auf die Community hören: Von 2191 Texturen sind noch 2191 mit KI gemacht.
 
 ## So machst du mit
 
@@ -33,7 +33,7 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/gui/platz.png" style="width:54px;height:54px" alt=""> | `gui/platz.png` | Platz im Inventar und in der Schnellleiste | 18 × 18 | 2 | – |
 | <img src="bilder/texturen/gui/platz_auswahl.png" style="width:60px;height:60px" alt=""> | `gui/platz_auswahl.png` | Gewählter Platz der Schnellleiste | 20 × 20 | 3 | – |
 
-## Blöcke (855)
+## Blöcke (858)
 
 | | Datei |
 |---|---|
@@ -161,6 +161,7 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/bloecke/buecherregal_seite.png" class="textur" width="48" height="48" alt=""> | `bloecke/buecherregal_seite.png` |
 | <img src="bilder/texturen/bloecke/buecherregal_unten.png" class="textur" width="48" height="48" alt=""> | `bloecke/buecherregal_unten.png` |
 | <img src="bilder/texturen/bloecke/cadmiumkabel.png" class="textur" width="48" height="48" alt=""> | `bloecke/cadmiumkabel.png` |
+| <img src="bilder/texturen/bloecke/chondrit.png" class="textur" width="48" height="48" alt=""> | `bloecke/chondrit.png` |
 | <img src="bilder/texturen/bloecke/chromit.png" class="textur" width="48" height="48" alt=""> | `bloecke/chromit.png` |
 | <img src="bilder/texturen/bloecke/chromkabel.png" class="textur" width="48" height="48" alt=""> | `bloecke/chromkabel.png` |
 | <img src="bilder/texturen/bloecke/coelestin.png" class="textur" width="48" height="48" alt=""> | `bloecke/coelestin.png` |
@@ -471,6 +472,7 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/bloecke/kohleblock.png" class="textur" width="48" height="48" alt=""> | `bloecke/kohleblock.png` |
 | <img src="bilder/texturen/bloecke/kohleerz.png" class="textur" width="48" height="48" alt=""> | `bloecke/kohleerz.png` |
 | <img src="bilder/texturen/bloecke/kohlevorkommen.png" class="textur" width="48" height="48" alt=""> | `bloecke/kohlevorkommen.png` |
+| <img src="bilder/texturen/bloecke/kohliger_chondrit.png" class="textur" width="48" height="48" alt=""> | `bloecke/kohliger_chondrit.png` |
 | <img src="bilder/texturen/bloecke/kolben_oben.png" class="textur" width="48" height="48" alt=""> | `bloecke/kolben_oben.png` |
 | <img src="bilder/texturen/bloecke/kolben_seite.png" class="textur" width="48" height="48" alt=""> | `bloecke/kolben_seite.png` |
 | <img src="bilder/texturen/bloecke/kolben_unten.png" class="textur" width="48" height="48" alt=""> | `bloecke/kolben_unten.png` |
@@ -570,6 +572,7 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/bloecke/melonenranke_stufe_1.png" class="textur" width="48" height="48" alt=""> | `bloecke/melonenranke_stufe_1.png` |
 | <img src="bilder/texturen/bloecke/melonenranke_stufe_2.png" class="textur" width="48" height="48" alt=""> | `bloecke/melonenranke_stufe_2.png` |
 | <img src="bilder/texturen/bloecke/melonenranke_stufe_3.png" class="textur" width="48" height="48" alt=""> | `bloecke/melonenranke_stufe_3.png` |
+| <img src="bilder/texturen/bloecke/meteoreisen.png" class="textur" width="48" height="48" alt=""> | `bloecke/meteoreisen.png` |
 | <img src="bilder/texturen/bloecke/methaneis.png" class="textur" width="48" height="48" alt=""> | `bloecke/methaneis.png` |
 | <img src="bilder/texturen/bloecke/mohn.png" class="textur" width="48" height="48" alt=""> | `bloecke/mohn.png` |
 | <img src="bilder/texturen/bloecke/molybdaenglanz.png" class="textur" width="48" height="48" alt=""> | `bloecke/molybdaenglanz.png` |

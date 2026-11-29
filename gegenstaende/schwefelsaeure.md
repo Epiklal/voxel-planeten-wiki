@@ -10,5 +10,5 @@ Die meistproduzierte Chemikalie der Welt – früher maß man daran, wie weit ei
 
 ## Verwendet für
 
-[Flusssäure](../gegenstaende/flusssaeure.md), [Seltenerd-Konzentrat](../gegenstaende/seltenerd_konzentrat.md), [Zinkrückstand](../gegenstaende/zinkrueckstand.md), [Selen](../elemente/selen.md), [Cobalt](../elemente/cobalt.md), [Uran](../elemente/uran.md)
+[Flusssäure](../gegenstaende/flusssaeure.md), [Seltenerd-Konzentrat](../gegenstaende/seltenerd_konzentrat.md), [Zinkrückstand](../gegenstaende/zinkrueckstand.md), [Selen](../elemente/selen.md), [Cobalt](../elemente/cobalt.md), [Uran](../elemente/uran.md), [Platinmetall-Konzentrat](../gegenstaende/platinmetall_konzentrat.md)
 

@@ -1,6 +1,6 @@
 # Alle Blöcke
 
-766 Stück, sortiert wie im Inventar.
+769 Stück, sortiert wie im Inventar.
 
 ## Baublöcke (408)
 
@@ -415,7 +415,7 @@
 | ![](bilder/bloecke/notenblock.png) | [Notenblock](bloecke/notenblock.md) |
 | ![](bilder/bloecke/zielblock.png) | [Zielblock](bloecke/zielblock.md) |
 
-## Natur (268)
+## Natur (271)
 
 | | Name |
 |---|---|
@@ -604,6 +604,9 @@
 | ![](bilder/bloecke/taster_2.png) | [Taster](bloecke/taster_2.md) |
 | ![](bilder/bloecke/fremdkristall.png) | [Fremdkristall](bloecke/fremdkristall.md) |
 | ![](bilder/bloecke/leuchtkristall.png) | [Leuchtkristall](bloecke/leuchtkristall.md) |
+| ![](bilder/bloecke/chondrit.png) | [Chondrit](bloecke/chondrit.md) |
+| ![](bilder/bloecke/kohliger_chondrit.png) | [Kohliger Chondrit](bloecke/kohliger_chondrit.md) |
+| ![](bilder/bloecke/meteoreisen.png) | [Meteoreisen](bloecke/meteoreisen.md) |
 | ![](bilder/bloecke/akaziensetzling.png) | [Akaziensetzling](bloecke/akaziensetzling.md) |
 | ![](bilder/bloecke/akazienholz.png) | [Akazienholz](bloecke/akazienholz.md) |
 | ![](bilder/bloecke/zierlauch.png) | [Zierlauch](bloecke/zierlauch.md) |

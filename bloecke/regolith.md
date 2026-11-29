@@ -7,7 +7,7 @@
 | Art | fester Block |
 | Abbauen | 0,75 s |
 | Vorkommen | Mond, Merkur |
-| Gibt es auf | [Merkur](../himmelskoerper/merkur.md), [Mond](../himmelskoerper/mond.md) |
+| Gibt es auf | [Merkur](../himmelskoerper/merkur.md), [Mond](../himmelskoerper/mond.md), [Vesta](../himmelskoerper/vesta.md) |
 
 ## Im Ofen
 

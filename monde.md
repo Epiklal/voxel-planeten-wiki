@@ -1,6 +1,6 @@
 # Alle Monde
 
-Im Spiel gibt es alle 466 bekannten Monde der Planeten und Zwergplaneten – mit ihren echten Bahnen und Größen.
+Im Spiel gibt es alle 477 bekannten Monde der Planeten und Zwergplaneten und die Monde bekannter Asteroiden – mit ihren echten Bahnen und Größen.
 
 ## Erde (1 Mond)
 
@@ -532,4 +532,65 @@ Im Spiel gibt es alle 466 bekannten Monde der Planeten und Zwergplaneten – mit
 | Name | Radius | Abstand | Umlauf | Richtung | Schwerkraft |
 |---|---|---|---|---|---|
 | [Vanth](himmelskoerper/vanth.md) | 221 km | 9000 km | 9,54 Tage | rückwärts | 0,0121 g |
+
+## Sylvia (2 Monde)
+
+| Name | Radius | Abstand | Umlauf | Richtung | Schwerkraft |
+|---|---|---|---|---|---|
+| [Remus](himmelskoerper/remus.md) | 3,5 km | 706 km | 33,1 h | vorwärts | 0,000199 g |
+| [Romulus](himmelskoerper/romulus.md) | 5,4 km | 1357 km | 3,65 Tage | vorwärts | 0,000308 g |
+
+## Kalliope (1 Mond)
+
+| Name | Radius | Abstand | Umlauf | Richtung | Schwerkraft |
+|---|---|---|---|---|---|
+| [Linus](himmelskoerper/linus.md) | 14 km | 1065 km | 3,6 Tage | vorwärts | 0,000798 g |
+
+## Eugenia (1 Mond)
+
+| Name | Radius | Abstand | Umlauf | Richtung | Schwerkraft |
+|---|---|---|---|---|---|
+| [Petit-Prince](himmelskoerper/petit_prince.md) | 3,5 km | 1184 km | 4,77 Tage | vorwärts | 0,000199 g |
+
+## Ida (1 Mond)
+
+| Name | Radius | Abstand | Umlauf | Richtung | Schwerkraft |
+|---|---|---|---|---|---|
+| [Dactyl](himmelskoerper/dactyl.md) | 0,7 km | 108 km | 37 h | vorwärts | 0,0000399 g |
+
+## Dinkinesh (1 Mond)
+
+| Name | Radius | Abstand | Umlauf | Richtung | Schwerkraft |
+|---|---|---|---|---|---|
+| [Selam](himmelskoerper/selam.md) | 0,11 km | 3,1 km | 2,2 Tage | vorwärts | 0,00000627 g |
+
+## Didymos (1 Mond)
+
+| Name | Radius | Abstand | Umlauf | Richtung | Schwerkraft |
+|---|---|---|---|---|---|
+| [Dimorphos](himmelskoerper/dimorphos.md) | 0,0755 km | 1,19 km | 11,4 h | vorwärts | 0,0000043 g |
+
+## Hektor (1 Mond)
+
+| Name | Radius | Abstand | Umlauf | Richtung | Schwerkraft |
+|---|---|---|---|---|---|
+| [Skamandrios](himmelskoerper/skamandrios.md) | 6 km | 957 km | 2,96 Tage | vorwärts | 0,000342 g |
+
+## Patroclus (1 Mond)
+
+| Name | Radius | Abstand | Umlauf | Richtung | Schwerkraft |
+|---|---|---|---|---|---|
+| [Menoetius](himmelskoerper/menoetius.md) | 52 km | 680 km | 4,28 Tage | vorwärts | 0,00296 g |
+
+## Eurybates (1 Mond)
+
+| Name | Radius | Abstand | Umlauf | Richtung | Schwerkraft |
+|---|---|---|---|---|---|
+| [Queta](himmelskoerper/queta.md) | 0,5 km | 2310 km | 82,5 Tage | vorwärts | 0,0000285 g |
+
+## Salacia (1 Mond)
+
+| Name | Radius | Abstand | Umlauf | Richtung | Schwerkraft |
+|---|---|---|---|---|---|
+| [Actaea](himmelskoerper/actaea.md) | 145 km | 5619 km | 5,49 Tage | vorwärts | 0,00826 g |
 

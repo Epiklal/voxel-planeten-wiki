@@ -19,6 +19,7 @@ Viele Meteoriten sind aus Eisen und Nickel. In den USA heißt die 5-Cent-Münze 
 ## Herstellen
 
 - 1 × [Pentlandit](../bloecke/pentlandit.md) → 1 × [Nickel](../elemente/nickel.md) (Ofen, 6 s)
+- 2 × [Meteoreisen](../bloecke/meteoreisen.md) → 1 × [Nickel](../elemente/nickel.md) (Ofen, 8 s)
 
 ## Ausrüstung
 

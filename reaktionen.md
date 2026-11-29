@@ -78,6 +78,7 @@ Maschine: [Elektrolyseanlage](gegenstaende/elektrolyseanlage.md)
 - 2 × [Kalkstein](bloecke/kalkstein.md) + 1 × [Salzsäure](gegenstaende/salzsaeure.md) → 1 × [Calcium](elemente/calcium.md) (Elektrolyseanlage, 10 s)
 - 2 × [Coelestin](bloecke/coelestin.md) + 1 × [Salzsäure](gegenstaende/salzsaeure.md) → 1 × [Strontium](elemente/strontium.md) (Elektrolyseanlage, 10 s)
 - 20 × [Wasser](bloecke/wasser.md) → 1 × [Schweres Wasser](gegenstaende/schweres_wasser.md) (Elektrolyseanlage, 30 s)
+- 4 × [Meteoreisen](bloecke/meteoreisen.md) + 1 × [Schwefelsäure](gegenstaende/schwefelsaeure.md) → 1 × [Platinmetall-Konzentrat](gegenstaende/platinmetall_konzentrat.md) (Elektrolyseanlage, 20 s)
 
 ## Luftzerlegungsanlage
 

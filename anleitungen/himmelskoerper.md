@@ -109,6 +109,25 @@ Eine flache Scheibe in Saturns Äquatorebene, 66 900–141 000 km vom Mittelpunk
 | Sedna    |   497 km |    11–150 Mrd. km | 12 700 Jahre |    10,3 h | –                                      | einer der rötesten Körper; braucht für eine Runde 12 700 Jahre |
 | Orcus    |   455 km |   4,6–7,2 Mrd. km |    247 Jahre |    13,2 h | Vanth                                  | graues Wassereis                                               |
 
+## Asteroiden
+
+Dazu 11 Asteroidenmonde (Dactyl, Dimorphos, Menoetius, Linus, Romulus und Remus …). Auf der Weltall-Karte zeigt sie der Filter „Asteroiden"; ihre Bahn sieht man, wenn man einen anklickt.
+
+**Unförmig statt rund:** Eros ist eine Banane, Itokawa ein Seeotter, Kleopatra ein Hundeknochen, Arrokoth zwei platte Scheiben, Bennu, Ryugu und Didymos sind Kreisel mit einem Grat am Äquator, kleine Brocken verbeult. Vesta hat den Riesenkrater Rheasilvia am Südpol und die Gräben um den Äquator, Mathilde Krater fast so groß wie sie selbst. Asteroiden sehen in jedem Welttyp aus wie in „Realistisch".
+
+**Woraus sie bestehen** (nach ihrem Spektrum):
+
+| Art | Beispiele | Boden und Gestein | Darin |
+| --- | --- | --- | --- |
+| C kohlig | Bennu, Ryugu, Mathilde | dunkler Regolith, Kohliger Chondrit | Wassereis, Graphit, Salz, Ölschiefer |
+| S steinig | Eros, Itokawa, Ida | Chondrit | Meteoreisen, Eisenerz, Schwefel, Nickel, Gold |
+| M metallisch | Psyche, Kleopatra | dunkler Staub über Meteoreisen | Nickel, Gold, Chondrit |
+| V basaltisch | Vesta | Regolith, Basalt | wie andere Gesteinskörper |
+| D dunkelrot | Trojaner | dunkler Regolith, Kohliger Chondrit, Eis | Eis |
+| eisig | Kentauren, Kuipergürtel | Tholine, Eis | Eis, Methaneis, Salz |
+
+Im Ofen gibt **Meteoreisen** Eisen oder Nickel, in der Elektrolyse mit Schwefelsäure Platinmetall-Konzentrat; **Kohliger Chondrit** gibt Kohlenstoff oder Wasser, **Chondrit** ein wenig Eisen.
+
 ## Monde
 
 | Planet        | Monde | davon groß (> 100 km Durchmesser)                                                          |
