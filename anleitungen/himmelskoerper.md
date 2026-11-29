@@ -128,6 +128,14 @@ Dazu 11 Asteroidenmonde (Dactyl, Dimorphos, Menoetius, Linus, Romulus und Remus 
 
 Im Ofen gibt **Meteoreisen** Eisen oder Nickel, in der Elektrolyse mit Schwefelsäure Platinmetall-Konzentrat; **Kohliger Chondrit** gibt Kohlenstoff oder Wasser, **Chondrit** ein wenig Eisen.
 
+## Asteroidenfelder
+
+Wer im Raumschiff durch einen Gürtel fliegt, sieht Brocken herumtreiben (6 bis 36 m groß, viele kleine, wenige große): in dünnen Gegenden ein paar, in Feldern bis 30 Stück um das Schiff. Sie tauchen 150 m bis 1,5 km entfernt auf (wer schnell fliegt, vor sich), treiben langsam und taumeln. Man kann sie abbauen, darauf landen, und Schiffe stoßen dagegen. Wer einen Schiffskern daraufsetzt, dem gehört der Brocken, er wird dann wie ein Schiff gespeichert. Alle anderen verschwinden, wenn 15 s lang niemand näher als 6 km ist.
+
+- **Wo:** im Sonnensystem der Hauptgürtel (2,06–3,3 AE, dünn in den Kirkwood-Lücken bei 2,50, 2,82, 2,96 und 3,28 AE, wo Jupiter aufräumt), die Trojaner 60° vor und hinter Jupiter und der Kuipergürtel (38–48 AE). In fremden Sternsystemen nach ihren Planeten: oft ein Gürtel vor dem ersten Gasriesen (wenn dort kein Gesteinsplanet kreist), manchmal Trojaner bei Riesen, oft ein eisiger Gürtel weit hinter dem letzten Planeten. Die Nummer des Sterns würfelt, was es gibt.
+- **Woraus:** im Hauptgürtel innen meist Chondrit, außen kohlig, überall ein paar aus Meteoreisen; Trojaner dunkelrot und kohlig; draußen Eis mit Tholin-Kruste und Methaneis. Darin Nester aus Erz (Meteoreisen, Nickel, Gold, Eis, Graphit …).
+- Beim Hineinfliegen kommt eine Meldung. `/asteroiden` zeigt die Dichte, wo man ist, `/asteroiden jetzt` lässt ein dichtes Feld auftauchen (auch außerhalb der Gürtel), `/asteroiden aus` schaltet sie ab (`asteroidenfelder.txt` im Weltordner).
+
 ## Monde
 
 | Planet        | Monde | davon groß (> 100 km Durchmesser)                                                          |
