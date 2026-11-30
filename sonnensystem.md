@@ -81,4 +81,37 @@ In der Mitte steht die [Sonne](himmelskoerper/sonne.md).
 | [Salacia](himmelskoerper/salacia.md) | 423 km | 42,055 AE (6291 Mio. km) | 273 Jahre | 6,5 h | 0,0121 g | 1 |
 | [Huya](himmelskoerper/huya.md) | 203 km | 39,251 AE (5872 Mio. km) | 246 Jahre | 5,28 h | 0,00579 g | 0 |
 
+## Kometen
+
+| Name | Radius | Abstand zur Sonne | Ein Jahr | Ein Tag | Schwerkraft | Monde |
+|---|---|---|---|---|---|---|
+| [Encke](himmelskoerper/encke.md) | 2,4 km | 2,218 AE (332 Mio. km) | 3,3 Jahre | 11,1 h | 0,0000363 g | 0 |
+| [Tschurjumow-Gerassimenko](himmelskoerper/tschurjumow_gerassimenko.md) | 1,7 km | 3,462 AE (518 Mio. km) | 6,44 Jahre | 12,8 h | 0,0000234 g | 0 |
+| [Tempel 1](himmelskoerper/tempel_1.md) | 3 km | 3,146 AE (471 Mio. km) | 5,58 Jahre | 40,7 h | 0,0000453 g | 0 |
+| [Tempel 2](himmelskoerper/tempel_2.md) | 5,3 km | 3,063 AE (458 Mio. km) | 5,36 Jahre | 8,93 h | 0,0000801 g | 0 |
+| [Wild 2](himmelskoerper/wild_2.md) | 2 km | 3,45 AE (516 Mio. km) | 6,41 Jahre | 13,5 h | 0,0000302 g | 0 |
+| [Hartley 2](himmelskoerper/hartley_2.md) | 0,8 km | 3,476 AE (520 Mio. km) | 6,48 Jahre | 18,1 h | 0,0000121 g | 0 |
+| [Borrelly](himmelskoerper/borrelly.md) | 2,4 km | 3,607 AE (540 Mio. km) | 6,85 Jahre | 28 h | 0,0000363 g | 0 |
+| [Giacobini-Zinner](himmelskoerper/giacobini_zinner.md) | 1 km | 3,5 AE (524 Mio. km) | 6,55 Jahre | 10,7 h | 0,0000151 g | 0 |
+| [Wirtanen](himmelskoerper/wirtanen.md) | 0,6 km | 3,093 AE (463 Mio. km) | 5,44 Jahre | 9 h | 0,00000906 g | 0 |
+| [Holmes](himmelskoerper/holmes.md) | 1,71 km | 3,626 AE (542 Mio. km) | 6,91 Jahre | 15 h | 0,0000258 g | 0 |
+| [Schaumasse](himmelskoerper/schaumasse.md) | 1,3 km | 4,056 AE (607 Mio. km) | 8,17 Jahre | 15 h | 0,0000196 g | 0 |
+| [Honda-Mrkos-Pajdušáková](himmelskoerper/honda_mrkos_pajdu_kov.md) | 0,8 km | 3,026 AE (453 Mio. km) | 5,26 Jahre | 7,6 h | 0,0000121 g | 0 |
+| [Machholz](himmelskoerper/machholz.md) | 3,2 km | 3,035 AE (454 Mio. km) | 5,29 Jahre | 15 h | 0,0000483 g | 0 |
+| [Tuttle](himmelskoerper/tuttle.md) | 2,25 km | 5,7 AE (853 Mio. km) | 13,6 Jahre | 11,4 h | 0,000034 g | 0 |
+| [Schwassmann-Wachmann](himmelskoerper/schwassmann_wachmann.md) | 30,2 km | 6,046 AE (904 Mio. km) | 14,9 Jahre | 2,41 Tage | 0,000456 g | 0 |
+| [Halley](himmelskoerper/halley.md) | 5,5 km | 17,929 AE (2682 Mio. km) | 75,9 Jahre | 2,2 Tage | 0,0000831 g | 0 |
+| [Tempel-Tuttle](himmelskoerper/tempel_tuttle.md) | 1,8 km | 10,338 AE (1547 Mio. km) | 33,2 Jahre | 15 h | 0,0000272 g | 0 |
+| [Swift-Tuttle](himmelskoerper/swift_tuttle.md) | 13 km | 26,092 AE (3903 Mio. km) | 133 Jahre | 15 h | 0,000196 g | 0 |
+| [Pons-Brooks](himmelskoerper/pons_brooks.md) | 15 km | 17,185 AE (2571 Mio. km) | 71,2 Jahre | 15 h | 0,000227 g | 0 |
+| [Olbers](himmelskoerper/olbers.md) | 3 km | 16,689 AE (2497 Mio. km) | 68,2 Jahre | 15 h | 0,0000453 g | 0 |
+| [Ikeya-Zhang](himmelskoerper/ikeya_zhang.md) | 2,5 km | 51,119 AE (7647 Mio. km) | 365 Jahre | 15 h | 0,0000378 g | 0 |
+| [Hale-Bopp](himmelskoerper/hale_bopp.md) | 30 km | 177,433 AE (26 544 Mio. km) | 2364 Jahre | 11,4 h | 0,000453 g | 0 |
+| [Hyakutake](himmelskoerper/hyakutake.md) | 2,1 km | 2124,755 AE (317 859 Mio. km) | 97 943 Jahre | 6,25 h | 0,0000317 g | 0 |
+| [NEOWISE](himmelskoerper/neowise.md) | 2,5 km | 358,468 AE (53 626 Mio. km) | 6787 Jahre | 7,6 h | 0,0000378 g | 0 |
+| [Lovejoy](himmelskoerper/lovejoy.md) | 0,5 km | 78,683 AE (11 771 Mio. km) | 698 Jahre | 15 h | 0,00000755 g | 0 |
+| [Ikeya-Seki](himmelskoerper/ikeya_seki.md) | 2,5 km | 91,6 AE (13 703 Mio. km) | 877 Jahre | 15 h | 0,0000378 g | 0 |
+| [Donati](himmelskoerper/donati.md) | 2,5 km | 156,132 AE (23 357 Mio. km) | 1951 Jahre | 15 h | 0,0000378 g | 0 |
+| [Bernardinelli-Bernstein](himmelskoerper/bernardinelli_bernstein.md) | 68,5 km | 26 773,137 AE (4 005 204 Mio. km) | 4 380 837 Jahre | 15 h | 0,00103 g | 0 |
+
 Alle Monde stehen auf der Seite [Alle Monde](monde.md).

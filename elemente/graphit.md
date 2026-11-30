@@ -20,6 +20,7 @@ Graphit und Diamant sind derselbe Stoff, nur anders gestapelt. Alles Leben auf d
 - 4 × [Kohle](../gegenstaende/kohle.md) → 1 × [Graphit](../elemente/graphit.md) (Induktionsofen, 12 s)
 - 1 × [Graphiterz](../bloecke/graphiterz.md) → 2 × [Graphit](../elemente/graphit.md) (Ofen, 4 s)
 - 2 × [Kohliger Chondrit](../bloecke/kohliger_chondrit.md) → 1 × [Graphit](../elemente/graphit.md) (Ofen, 6 s)
+- 4 × [Kometeneis](../bloecke/kometeneis.md) → 1 × [Graphit](../elemente/graphit.md) (Ofen, 10 s)
 
 ## Verwendet für
 

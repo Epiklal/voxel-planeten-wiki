@@ -338,6 +338,7 @@ bloecke/leuchtkristall.md	Leuchtkristall	Block
 bloecke/chondrit.md	Chondrit	Block
 bloecke/kohliger_chondrit.md	Kohliger Chondrit	Block
 bloecke/meteoreisen.md	Meteoreisen	Block
+bloecke/kometeneis.md	Kometeneis	Block
 gegenstaende/kohle.md	Kohle	Gegenstand
 elemente/eisenbarren.md	Eisenbarren	Element
 elemente/kupferbarren.md	Kupferbarren	Element
@@ -2307,6 +2308,34 @@ himmelskoerper/petit_prince.md	Petit-Prince	Mond
 himmelskoerper/queta.md	Queta	Mond
 himmelskoerper/skamandrios.md	Skamandrios	Mond
 himmelskoerper/actaea.md	Actaea	Mond
+himmelskoerper/encke.md	Encke	Komet
+himmelskoerper/tschurjumow_gerassimenko.md	Tschurjumow-Gerassimenko	Komet
+himmelskoerper/tempel_1.md	Tempel 1	Komet
+himmelskoerper/tempel_2.md	Tempel 2	Komet
+himmelskoerper/wild_2.md	Wild 2	Komet
+himmelskoerper/hartley_2.md	Hartley 2	Komet
+himmelskoerper/borrelly.md	Borrelly	Komet
+himmelskoerper/giacobini_zinner.md	Giacobini-Zinner	Komet
+himmelskoerper/wirtanen.md	Wirtanen	Komet
+himmelskoerper/holmes.md	Holmes	Komet
+himmelskoerper/schaumasse.md	Schaumasse	Komet
+himmelskoerper/honda_mrkos_pajdu_kov.md	Honda-Mrkos-Pajdušáková	Komet
+himmelskoerper/machholz.md	Machholz	Komet
+himmelskoerper/tuttle.md	Tuttle	Komet
+himmelskoerper/schwassmann_wachmann.md	Schwassmann-Wachmann	Komet
+himmelskoerper/halley.md	Halley	Komet
+himmelskoerper/tempel_tuttle.md	Tempel-Tuttle	Komet
+himmelskoerper/swift_tuttle.md	Swift-Tuttle	Komet
+himmelskoerper/pons_brooks.md	Pons-Brooks	Komet
+himmelskoerper/olbers.md	Olbers	Komet
+himmelskoerper/ikeya_zhang.md	Ikeya-Zhang	Komet
+himmelskoerper/hale_bopp.md	Hale-Bopp	Komet
+himmelskoerper/hyakutake.md	Hyakutake	Komet
+himmelskoerper/neowise.md	NEOWISE	Komet
+himmelskoerper/lovejoy.md	Lovejoy	Komet
+himmelskoerper/ikeya_seki.md	Ikeya-Seki	Komet
+himmelskoerper/donati.md	Donati	Komet
+himmelskoerper/bernardinelli_bernstein.md	Bernardinelli-Bernstein	Komet
 sonnensystem.md	Sonnensystem	Übersicht
 exoplaneten.md	Echte Exoplaneten	Übersicht
 monde.md	Alle Monde	Übersicht

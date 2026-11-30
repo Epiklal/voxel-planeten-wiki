@@ -12,6 +12,7 @@
 
 - 1 × [Eis](../bloecke/eis.md) oder [Graues Eis](../bloecke/graues_eis.md) oder [Schmutziges Eis](../bloecke/schmutziges_eis.md) → 1 × [Wasser](../bloecke/wasser.md) (Ofen, 3 s)
 - 4 × [Kohliger Chondrit](../bloecke/kohliger_chondrit.md) → 1 × [Wasser](../bloecke/wasser.md) (Ofen, 10 s)
+- 1 × [Kometeneis](../bloecke/kometeneis.md) → 1 × [Wasser](../bloecke/wasser.md) (Ofen, 4 s)
 
 ## Verwendet für
 

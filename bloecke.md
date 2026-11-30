@@ -1,6 +1,6 @@
 # Alle Blöcke
 
-769 Stück, sortiert wie im Inventar.
+770 Stück, sortiert wie im Inventar.
 
 ## Baublöcke (408)
 
@@ -415,7 +415,7 @@
 | ![](bilder/bloecke/notenblock.png) | [Notenblock](bloecke/notenblock.md) |
 | ![](bilder/bloecke/zielblock.png) | [Zielblock](bloecke/zielblock.md) |
 
-## Natur (271)
+## Natur (272)
 
 | | Name |
 |---|---|
@@ -607,6 +607,7 @@
 | ![](bilder/bloecke/chondrit.png) | [Chondrit](bloecke/chondrit.md) |
 | ![](bilder/bloecke/kohliger_chondrit.png) | [Kohliger Chondrit](bloecke/kohliger_chondrit.md) |
 | ![](bilder/bloecke/meteoreisen.png) | [Meteoreisen](bloecke/meteoreisen.md) |
+| ![](bilder/bloecke/kometeneis.png) | [Kometeneis](bloecke/kometeneis.md) |
 | ![](bilder/bloecke/akaziensetzling.png) | [Akaziensetzling](bloecke/akaziensetzling.md) |
 | ![](bilder/bloecke/akazienholz.png) | [Akazienholz](bloecke/akazienholz.md) |
 | ![](bilder/bloecke/zierlauch.png) | [Zierlauch](bloecke/zierlauch.md) |

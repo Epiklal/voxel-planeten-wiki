@@ -1,6 +1,6 @@
 # Texturen gesucht
 
-Viele Texturen in ExoGrid Industry sind noch mit KI erstellt. Wir wollen sie nach und nach durch gemalte Pixel-Texturen ersetzen und dabei auf die Community hören: Von 2191 Texturen sind noch 2191 mit KI gemacht.
+Viele Texturen in ExoGrid Industry sind noch mit KI erstellt. Wir wollen sie nach und nach durch gemalte Pixel-Texturen ersetzen und dabei auf die Community hören: Von 2192 Texturen sind noch 2192 mit KI gemacht.
 
 ## So machst du mit
 
@@ -33,7 +33,7 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/gui/platz.png" style="width:54px;height:54px" alt=""> | `gui/platz.png` | Platz im Inventar und in der Schnellleiste | 18 × 18 | 2 | – |
 | <img src="bilder/texturen/gui/platz_auswahl.png" style="width:60px;height:60px" alt=""> | `gui/platz_auswahl.png` | Gewählter Platz der Schnellleiste | 20 × 20 | 3 | – |
 
-## Blöcke (858)
+## Blöcke (859)
 
 | | Datei |
 |---|---|
@@ -479,6 +479,7 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/bloecke/kolbenkopf_oben.png" class="textur" width="48" height="48" alt=""> | `bloecke/kolbenkopf_oben.png` |
 | <img src="bilder/texturen/bloecke/kolbenkopf_seite.png" class="textur" width="48" height="48" alt=""> | `bloecke/kolbenkopf_seite.png` |
 | <img src="bilder/texturen/bloecke/kolbenkopf_unten.png" class="textur" width="48" height="48" alt=""> | `bloecke/kolbenkopf_unten.png` |
+| <img src="bilder/texturen/bloecke/kometeneis.png" class="textur" width="48" height="48" alt=""> | `bloecke/kometeneis.png` |
 | <img src="bilder/texturen/bloecke/kornblume.png" class="textur" width="48" height="48" alt=""> | `bloecke/kornblume.png` |
 | <img src="bilder/texturen/bloecke/kryobox_oben.png" class="textur" width="48" height="48" alt=""> | `bloecke/kryobox_oben.png` |
 | <img src="bilder/texturen/bloecke/kryobox_seite.png" class="textur" width="48" height="48" alt=""> | `bloecke/kryobox_seite.png` |

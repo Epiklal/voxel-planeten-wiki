@@ -136,6 +136,14 @@ Wer im Raumschiff durch einen Gürtel fliegt, sieht Brocken herumtreiben (6 bis 
 - **Woraus:** im Hauptgürtel innen meist Chondrit, außen kohlig, überall ein paar aus Meteoreisen; Trojaner dunkelrot und kohlig; draußen Eis mit Tholin-Kruste und Methaneis. Darin Nester aus Erz (Meteoreisen, Nickel, Gold, Eis, Graphit …).
 - Beim Hineinfliegen kommt eine Meldung. `/asteroiden` zeigt die Dichte, wo man ist, `/asteroiden jetzt` lässt ein dichtes Feld auftauchen (auch außerhalb der Gürtel), `/asteroiden aus` schaltet sie ab (`asteroidenfelder.txt` im Weltordner).
 
+## Kometen
+
+Sie stehen dort, wo sie zur Spielzeit wirklich standen (neue Welten beginnen am 1.1.2000, im Zeit-Fenster – Taste U – lässt sich die echte Zeit einstellen): Encke war im September 2000 an der Sonne und kommt im Februar 2027 wieder, Halley erst 2061.
+
+- **Der Kern** ist ein kleiner, unförmiger Körper zum Landen (Tschurjumow-Gerassimenko die Ente aus zwei Lappen, Hartley 2 eine Erdnuss, Borrelly ein Kegel): unter schwarzem Staub liegt Kometeneis (schmilzt im Ofen zu Wasser, 4 Stück geben Kohlenstoff) mit Nestern aus reinem Eis, Graphit, Schwefel und Ölschiefer.
+- **Koma und Schweife** wachsen in Sonnennähe – so hell, wie es die Helligkeitswerte der Datenbank sagen (M1, K1): die Koma grün leuchtend, der Gasschweif blau und gerade von der Sonne weg, der Staubschweif breit und gebogen, am hellsten, wenn man durch ihn zur Sonne schaut. Ab etwa 4 AE wachsen die Schweife, unter 1,5 AE sind sie ganz da. Man sieht sie von der Erde aus am Nachthimmel und fliegt im Raumschiff durch sie hindurch; auf dem Kern leuchtet der ganze Himmel grünlich.
+- Auf der Weltall-Karte zeigt sie der Filter „Kometen", aktive mit ihren Schweifen (immer beschriftet); die Bahn sieht man, wenn man einen anklickt.
+
 ## Monde
 
 | Planet        | Monde | davon groß (> 100 km Durchmesser)                                                          |
