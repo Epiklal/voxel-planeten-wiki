@@ -153,6 +153,10 @@ Sie stehen dort, wo sie zur Spielzeit wirklich standen (neue Welten beginnen am 
 - **Hinfliegen:** In der Sternkarte erscheinen die Nebel als farbige Kreise (die echten mit Namen, auch über die Suche, ausgedachte als „EGN 1234"). Anklicken richtet die Karte auf den Nebel aus, „Als Ziel" setzt den Wegweiser (im Kreativmodus reist „Hinreisen" sofort hin); im Cockpit springt „Warp ins Leere (Mitte)" mitten hinein. Wer zum ersten Mal hineinfliegt, bekommt „Entdeckt!" mit einer echten Tatsache und Erfahrung.
 - **Gas sammeln:** Der **Nebelsammler** (Werkbank: 2 YBCO-Supraleiter, 4 Kupferkabel, 6 Aluminiumblech, 1 Modularer Rahmen) kommt ans Treibstoffnetz eines Schiffs. Im Nebel füllt er die Tanks mit Wasserstoff – im dichten Kern am meisten, in planetarischen Nebeln und Dunkelwolken mehr als in Reflexionsnebeln. Ab und zu bleibt eine Flasche eines anderen Elements hängen, die an jemanden an Bord geht: Sauerstoff, Stickstoff, Schwefel, Neon und Helium aus Emissionsnebeln, Kohlenstoff und Silizium aus Staub, Eisen und Nickel aus Supernova-Überresten – dort selten auch Gold, Platin und Uran –, aus Dunkelwolken auch Helium-3.
 
+## Milchstraße und Nachbargalaxien am Himmel
+
+Bei dunklem Himmel zieht sich das Band der Milchstraße über den Himmel – gerechnet aus demselben Modell wie die Sternkarte (Scheibe, vier Arme, Balken, Kern), mit einer dünnen Staubschicht davor. Am hellsten ist es in Richtung Schütze, wo das Zentrum liegt, zerteilt von dunklen Staubbahnen; Dunkelwolken wie der Kohlensack stehen als schwarze Flecken davor. Mit bloßem Auge sieht man auch die Magellanschen Wolken und die Andromeda-Galaxie als schwache Flecken. Weil alles aus dem Modell kommt, stimmt der Himmel überall: Näher am Zentrum wird das Band heller, mitten in einer fremden Galaxie zieht sich deren Band über den Himmel, und zwischen den Galaxien sieht man die Milchstraße von außen als Spirale – einzelne Sterne gibt es dort keine mehr.
+
 ## Monde
 
 | Planet        | Monde | davon groß (> 100 km Durchmesser)                                                          |
