@@ -115,3 +115,39 @@ In der Mitte steht die [Sonne](himmelskoerper/sonne.md).
 | [Bernardinelli-Bernstein](himmelskoerper/bernardinelli_bernstein.md) | 68,5 km | 26 773,137 AE (4 005 204 Mio. km) | 4 380 837 Jahre | 15 h | 0,00103 g | 0 |
 
 Alle Monde stehen auf der Seite [Alle Monde](monde.md).
+
+## Gasnebel
+
+Zwischen den Sternen: echte Gasnebel an ihren echten Orten, man kann hinfliegen und mit dem Nebelsammler Gas tanken.
+
+| Name | Art | Entfernung | Größe | Tatsache |
+|---|---|---|---|---|
+| Orionnebel | Emissionsnebel | 84 981 100,174 AE (12 712 991 636 Mio. km) | 1 485 106,605 AE (222 168 786 Mio. km) | Im Orionnebel entstehen gerade Sterne – mit bloßem Auge sieht man ihn als Fleck im Schwert des Orion, 1300 Lichtjahre entfernt. |
+| Flammennebel | Emissionsnebel | 86 631 218,624 AE (12 959 845 842 Mio. km) | 618 794,419 AE (92 570 327 Mio. km) | Hinter der dunklen Staubbahn des Flammennebels versteckt sich ein Haufen junger Sterne, den erst Infrarot-Teleskope sahen. |
+| IC 434 | Emissionsnebel | 88 693 866,686 AE (13 268 413 600 Mio. km) | 1 443 853,644 AE (215 997 431 Mio. km) | Das rote Leuchten von IC 434 kommt von Wasserstoff, den der heiße Stern Sigma Orionis zum Leuchten bringt. |
+| Pferdekopfnebel | Dunkelwolke | 82 505 922,499 AE (12 342 710 326 Mio. km) | 309 397,209 AE (46 285 164 Mio. km) | Der Pferdekopf ist kalter Staub vor leuchtendem Gas – in ein paar Millionen Jahren hat das Sternlicht ihn weggefressen. |
+| Hexenkopfnebel | Reflexionsnebel | 59 816 793,812 AE (8 948 464 986 Mio. km) | 2 887 707,287 AE (431 994 861 Mio. km) | Der Hexenkopfnebel leuchtet nicht selbst: Er spiegelt das blaue Licht des hellen Sterns Rigel. |
+| Rosettennebel | Emissionsnebel | 330 023 689,995 AE (49 370 841 304 Mio. km) | 8 250 592,25 AE (1 234 271 033 Mio. km) | Die Mitte des Rosettennebels ist leer gefegt – der Sternwind seines Haufens NGC 2244 hat das Gas nach außen gedrückt. |
+| Kaliforniennebel | Emissionsnebel | 61 879 441,874 AE (9 257 032 744 Mio. km) | 4 950 355,35 AE (740 562 620 Mio. km) | Der Kaliforniennebel ist fast so lang wie drei Vollmonde nebeneinander, aber so schwach, dass man ihn kaum sieht. |
+| Plejadennebel | Reflexionsnebel | 28 052 013,65 AE (4 196 521 511 Mio. km) | 825 059,225 AE (123 427 103 Mio. km) | Die Plejaden ziehen nur zufällig durch diese Staubwolke – der Nebel ist älter und gehört nicht zu ihnen. |
+| Krebsnebel | Supernova-Überrest | 412 529 612,494 AE (61 713 551 630 Mio. km) | 701 300,341 AE (104 913 038 Mio. km) | Den Stern, der zum Krebsnebel explodierte, sahen chinesische Astronomen im Jahr 1054 – drei Wochen lang sogar am Tag. |
+| Schleiernebel | Supernova-Überrest | 151 604 632,592 AE (22 679 730 224 Mio. km) | 7 838 062,637 AE (1 172 557 481 Mio. km) | Der Schleiernebel ist die Druckwelle einer Supernova vor etwa 10 000 Jahren und breitet sich noch immer aus. |
+| Vela-Supernovaüberrest | Supernova-Überrest | 59 197 999,393 AE (8 855 894 659 Mio. km) | 7 838 062,637 AE (1 172 557 481 Mio. km) | In der Mitte des Vela-Überrests dreht sich der Pulsar, der von dem Stern blieb – elfmal je Sekunde. |
+| Nordamerikanebel | Emissionsnebel | 163 980 520,966 AE (24 531 136 773 Mio. km) | 6 600 473,8 AE (987 416 826 Mio. km) | Der Nordamerikanebel hat seinen Umriss von einer Dunkelwolke davor, die den „Golf von Mexiko“ ausschneidet. |
+| Lagunennebel | Emissionsnebel | 257 831 007,809 AE (38 570 969 769 Mio. km) | 6 600 473,8 AE (987 416 826 Mio. km) | Der Lagunennebel ist im Sommer mit bloßem Auge zu sehen – als heller Fleck in der Milchstraße im Schützen. |
+| Trifidnebel | Emissionsnebel | 330 023 689,995 AE (49 370 841 304 Mio. km) | 2 475 177,675 AE (370 281 310 Mio. km) | Der Trifidnebel ist drei Nebel in einem: rotes Leuchtgas, blauer Spiegelstaub und dunkle Bahnen, die ihn dritteln. |
+| Omeganebel | Emissionsnebel | 350 650 170,62 AE (52 456 518 885 Mio. km) | 2 475 177,675 AE (370 281 310 Mio. km) | Im Omeganebel steckt so viel Gas, dass daraus noch Tausende Sterne werden können. |
+| Adlernebel | Emissionsnebel | 358 900 762,87 AE (53 690 789 918 Mio. km) | 4 125 296,125 AE (617 135 516 Mio. km) | Im Adlernebel stehen die „Säulen der Schöpfung“: Staubtürme, mehrere Lichtjahre hoch, in denen Sterne entstehen. |
+| Carinanebel | Emissionsnebel | 474 409 054,368 AE (70 970 584 374 Mio. km) | 24 751 776,75 AE (3 702 813 098 Mio. km) | Im Carinanebel steht Eta Carinae, ein Riesenstern, der 1843 kurz der zweithellste Stern am Himmel war. |
+| Herznebel | Emissionsnebel | 474 409 054,368 AE (70 970 584 374 Mio. km) | 11 550 829,15 AE (1 727 979 446 Mio. km) | Der Herznebel wird von einem Haufen junger Sterne erhitzt, die zusammen das Gas aushöhlen. |
+| Seelennebel | Emissionsnebel | 474 409 054,368 AE (70 970 584 374 Mio. km) | 9 075 651,475 AE (1 357 698 136 Mio. km) | Der Seelennebel und der Herznebel sind Nachbarn – zusammen ein riesiges Sternentstehungsgebiet in der Kassiopeia. |
+| Rho-Ophiuchi-Wolke | Reflexionsnebel | 28 877 072,875 AE (4 319 948 614 Mio. km) | 1 031 324,031 AE (154 283 879 Mio. km) | Die Rho-Ophiuchi-Wolke ist eins der nächsten Sternentstehungsgebiete – nur 460 Lichtjahre entfernt. |
+| Irisnebel | Reflexionsnebel | 88 693 866,686 AE (13 268 413 600 Mio. km) | 412 529,612 AE (61 713 552 Mio. km) | Der Irisnebel ist Staub um einen jungen, heißen Stern, dessen Licht er blau streut. |
+| Kohlensack | Dunkelwolke | 37 127 665,124 AE (5 554 219 647 Mio. km) | 3 712 766,512 AE (555 421 965 Mio. km) | Der Kohlensack ist die bekannteste Dunkelwolke: Schon die Aborigines sahen in ihm den Kopf des Emus am Himmel. |
+| Ringnebel | Planetarischer Nebel | 162 949 196,935 AE (24 376 852 894 Mio. km) | 123 758,884 AE (18 514 065 Mio. km) | Der Ringnebel ist eigentlich ein Fass aus Gas – wir schauen genau von oben hinein. |
+| Hantelnebel | Planetarischer Nebel | 86 012 424,205 AE (12 867 275 515 Mio. km) | 226 891,287 AE (33 942 453 Mio. km) | Der Hantelnebel war der erste planetarische Nebel, den man fand: Charles Messier sah ihn 1764. |
+| Helixnebel | Planetarischer Nebel | 41 252 961,249 AE (6 171 355 163 Mio. km) | 371 276,651 AE (55 542 196 Mio. km) | Der Helixnebel heißt auch „Auge Gottes“ – er ist einer der nächsten planetarischen Nebel. |
+| Katzenaugennebel | Planetarischer Nebel | 206 264 806,247 AE (30 856 775 815 Mio. km) | 49 503,553 AE (7 405 626 Mio. km) | Der Katzenaugennebel hat elf ineinander liegende Hüllen – sein Stern stieß sie alle 1500 Jahre ab. |
+| Eulennebel | Planetarischer Nebel | 127 884 179,873 AE (19 131 201 005 Mio. km) | 111 382,995 AE (16 662 659 Mio. km) | Zwei dunkle Flecken in der Hülle machen den Eulennebel zum Eulengesicht. |
+| Eskimonebel | Planetarischer Nebel | 181 513 029,497 AE (27 153 962 717 Mio. km) | 70 130,034 AE (10 491 304 Mio. km) | Der Eskimonebel bläst sein Gas mit 1,5 Millionen km/h ab. |
+| Tarantelnebel | Emissionsnebel | 10 307 052 368,167 AE (1 541 913 087 471 Mio. km) | 41 252 961,249 AE (6 171 355 163 Mio. km) | Stünde der Tarantelnebel so nah wie der Orionnebel, würfe er Schatten auf der Erde. |

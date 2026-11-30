@@ -144,6 +144,15 @@ Sie stehen dort, wo sie zur Spielzeit wirklich standen (neue Welten beginnen am 
 - **Koma und Schweife** wachsen in Sonnennähe – so hell, wie es die Helligkeitswerte der Datenbank sagen (M1, K1): die Koma grün leuchtend, der Gasschweif blau und gerade von der Sonne weg, der Staubschweif breit und gebogen, am hellsten, wenn man durch ihn zur Sonne schaut. Ab etwa 4 AE wachsen die Schweife, unter 1,5 AE sind sie ganz da. Man sieht sie von der Erde aus am Nachthimmel und fliegt im Raumschiff durch sie hindurch; auf dem Kern leuchtet der ganze Himmel grünlich.
 - Auf der Weltall-Karte zeigt sie der Filter „Kometen", aktive mit ihren Schweifen (immer beschriftet); die Bahn sieht man, wenn man einen anklickt.
 
+## Gasnebel
+
+29 echte Gasnebel stehen an ihren echten Orten und in echter Größe: Orionnebel, Pferdekopfnebel, Lagunen-, Trifid-, Adler-, Omega-, Carina-, Rosetten-, Herz- und Seelennebel, der Krebsnebel, der Schleiernebel, der Ringnebel, Helix-, Hantel- und Katzenaugennebel, der Kohlensack, in der Großen Magellanschen Wolke der Tarantelnebel und mehr. Weiter draußen in den Spiralarmen der Milchstraße (ab 2,5 kpc von der Sonne) liegen ausgedachte Nebel, aus der Stelle gewürfelt – immer dieselben.
+
+- **Fünf Arten:** Emissionsnebel (rotes Wasserstoffgas, im heißen Kern grünblau, mit dunklen Staubbahnen), Reflexionsnebel (blau gestreutes Sternlicht), planetarische Nebel (Hüllen sterbender Sterne, innen grünblau, am Rand rot), Supernova-Überreste (Fäden der Druckwelle; der Krebsnebel gefüllt, mit bläulichem Leuchten) und Dunkelwolken, die die Sterne dahinter verschlucken.
+- **Am Himmel:** Von der Erde aus sind sie so klein wie in echt – der Orionnebel ein schwacher rötlicher Fleck im Schwert des Orion, im Teleskop größer. Je näher man kommt, desto größer werden sie; mitten drin leuchten Gasfetzen ringsum.
+- **Hinfliegen:** In der Sternkarte erscheinen die Nebel als farbige Kreise (die echten mit Namen, auch über die Suche, ausgedachte als „EGN 1234"). Anklicken richtet die Karte auf den Nebel aus, „Als Ziel" setzt den Wegweiser (im Kreativmodus reist „Hinreisen" sofort hin); im Cockpit springt „Warp ins Leere (Mitte)" mitten hinein. Wer zum ersten Mal hineinfliegt, bekommt „Entdeckt!" mit einer echten Tatsache und Erfahrung.
+- **Gas sammeln:** Der **Nebelsammler** (Werkbank: 2 YBCO-Supraleiter, 4 Kupferkabel, 6 Aluminiumblech, 1 Modularer Rahmen) kommt ans Treibstoffnetz eines Schiffs. Im Nebel füllt er die Tanks mit Wasserstoff – im dichten Kern am meisten, in planetarischen Nebeln und Dunkelwolken mehr als in Reflexionsnebeln. Ab und zu bleibt eine Flasche eines anderen Elements hängen, die an jemanden an Bord geht: Sauerstoff, Stickstoff, Schwefel, Neon und Helium aus Emissionsnebeln, Kohlenstoff und Silizium aus Staub, Eisen und Nickel aus Supernova-Überresten – dort selten auch Gold, Platin und Uran –, aus Dunkelwolken auch Helium-3.
+
 ## Monde
 
 | Planet        | Monde | davon groß (> 100 km Durchmesser)                                                          |

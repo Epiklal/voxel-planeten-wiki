@@ -339,6 +339,7 @@ bloecke/chondrit.md	Chondrit	Block
 bloecke/kohliger_chondrit.md	Kohliger Chondrit	Block
 bloecke/meteoreisen.md	Meteoreisen	Block
 bloecke/kometeneis.md	Kometeneis	Block
+bloecke/nebelsammler.md	Nebelsammler	Block
 gegenstaende/kohle.md	Kohle	Gegenstand
 elemente/eisenbarren.md	Eisenbarren	Element
 elemente/kupferbarren.md	Kupferbarren	Element

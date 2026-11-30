@@ -1,6 +1,6 @@
 # Texturen gesucht
 
-Viele Texturen in ExoGrid Industry sind noch mit KI erstellt. Wir wollen sie nach und nach durch gemalte Pixel-Texturen ersetzen und dabei auf die Community hören: Von 2192 Texturen sind noch 2192 mit KI gemacht.
+Viele Texturen in ExoGrid Industry sind noch mit KI erstellt. Wir wollen sie nach und nach durch gemalte Pixel-Texturen ersetzen und dabei auf die Community hören: Von 2195 Texturen sind noch 2195 mit KI gemacht.
 
 ## So machst du mit
 
@@ -33,7 +33,7 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/gui/platz.png" style="width:54px;height:54px" alt=""> | `gui/platz.png` | Platz im Inventar und in der Schnellleiste | 18 × 18 | 2 | – |
 | <img src="bilder/texturen/gui/platz_auswahl.png" style="width:60px;height:60px" alt=""> | `gui/platz_auswahl.png` | Gewählter Platz der Schnellleiste | 20 × 20 | 3 | – |
 
-## Blöcke (859)
+## Blöcke (862)
 
 | | Datei |
 |---|---|
@@ -585,6 +585,9 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/bloecke/myzel_unten.png" class="textur" width="48" height="48" alt=""> | `bloecke/myzel_unten.png` |
 | <img src="bilder/texturen/bloecke/nasser_schwamm.png" class="textur" width="48" height="48" alt=""> | `bloecke/nasser_schwamm.png` |
 | <img src="bilder/texturen/bloecke/natriumkabel.png" class="textur" width="48" height="48" alt=""> | `bloecke/natriumkabel.png` |
+| <img src="bilder/texturen/bloecke/nebelsammler_oben.png" class="textur" width="48" height="48" alt=""> | `bloecke/nebelsammler_oben.png` |
+| <img src="bilder/texturen/bloecke/nebelsammler_seite.png" class="textur" width="48" height="48" alt=""> | `bloecke/nebelsammler_seite.png` |
+| <img src="bilder/texturen/bloecke/nebelsammler_unten.png" class="textur" width="48" height="48" alt=""> | `bloecke/nebelsammler_unten.png` |
 | <img src="bilder/texturen/bloecke/niob_supraleiter.png" class="textur" width="48" height="48" alt=""> | `bloecke/niob_supraleiter.png` |
 | <img src="bilder/texturen/bloecke/notenblock.png" class="textur" width="48" height="48" alt=""> | `bloecke/notenblock.png` |
 | <img src="bilder/texturen/bloecke/obsidian.png" class="textur" width="48" height="48" alt=""> | `bloecke/obsidian.png` |
