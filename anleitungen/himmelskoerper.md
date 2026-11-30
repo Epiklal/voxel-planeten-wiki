@@ -157,6 +157,12 @@ Sie stehen dort, wo sie zur Spielzeit wirklich standen (neue Welten beginnen am 
 
 Bei dunklem Himmel zieht sich das Band der Milchstraße über den Himmel – gerechnet aus demselben Modell wie die Sternkarte (Scheibe, vier Arme, Balken, Kern), mit einer dünnen Staubschicht davor. Am hellsten ist es in Richtung Schütze, wo das Zentrum liegt, zerteilt von dunklen Staubbahnen; Dunkelwolken wie der Kohlensack stehen als schwarze Flecken davor. Mit bloßem Auge sieht man auch die Magellanschen Wolken und die Andromeda-Galaxie als schwache Flecken. Weil alles aus dem Modell kommt, stimmt der Himmel überall: Näher am Zentrum wird das Band heller, mitten in einer fremden Galaxie zieht sich deren Band über den Himmel, und zwischen den Galaxien sieht man die Milchstraße von außen als Spirale – einzelne Sterne gibt es dort keine mehr.
 
+## Sternschnuppen und Meteoriten
+
+- **Sternschnuppen:** Bei dunklem Himmel huscht ab und zu eine über den Himmel – auf jedem Körper mit Luft, auch auf dem Mars. Auf der Erde kommen die echten Meteorströme zu ihrem echten Datum dazu, alle Sternschnuppen eines Stroms scheinbar aus einem Punkt am Himmel: Quadrantiden (Anfang Januar), Lyriden (April), Eta-Aquariiden (Mai, Staub des Halleyschen Kometen), Perseiden (um den 12. August, bis zu 200 je Stunde), Orioniden (Oktober), Leoniden (November), Geminiden (Mitte Dezember, der stärkste) und weitere. Schnelle Ströme leuchten kurz und grünlich, langsame länger und gelblich. Am Himmel sieht man für alle am selben Ort dieselben.
+- **Meteoriten:** Etwa alle halbe Stunde fällt bei jemandem ein Brocken herunter: erst eine helle Feuerkugel am Himmel (auch am Tag als heller Punkt), dann fällt er dunkel weiter und schlägt 1–3 km entfernt ein – mit Blitz und einem Donner, der mit dem Schall erst später ankommt. Im Chat steht ungefähr, wo („etwa 1,4 km im Südosten"). Am Einschlag bleibt ein Krater mit dem Meteoriten darin: meist Chondrit, selten kohliger Chondrit oder Meteoreisen; am Rand geschmolzenes Gestein (Basalt, Obsidian). Meteoriten schlagen nie bei Spielern, Schiffen oder Bauwerken ein. Auf Körpern ohne Luft gibt es keine Feuerkugel – dort schlägt er einfach ein.
+- **Für Admins:** `/meteorit [Meter]` lässt sofort einen fallen (mit Zahl genau dorthin, wohin man schaut), `/meteoriten an|aus` schaltet sie ab.
+
 ## Monde
 
 | Planet        | Monde | davon groß (> 100 km Durchmesser)                                                          |
