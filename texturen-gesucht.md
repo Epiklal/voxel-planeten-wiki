@@ -1,6 +1,6 @@
 # Texturen gesucht
 
-Viele Texturen in ExoGrid Industry sind noch mit KI erstellt. Wir wollen sie nach und nach durch gemalte Pixel-Texturen ersetzen und dabei auf die Community hören: Von 2179 Texturen sind noch 2179 mit KI gemacht.
+Viele Texturen in ExoGrid Industry sind noch mit KI erstellt. Wir wollen sie nach und nach durch gemalte Pixel-Texturen ersetzen und dabei auf die Community hören: Von 2180 Texturen sind noch 2180 mit KI gemacht.
 
 ## So machst du mit
 
@@ -884,7 +884,7 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/bloecke/zirkon.png" class="textur" width="48" height="48" alt=""> | `bloecke/zirkon.png` |
 | <img src="bilder/texturen/bloecke/zuckerrohr.png" class="textur" width="48" height="48" alt=""> | `bloecke/zuckerrohr.png` |
 
-## Gegenstände (1299)
+## Gegenstände (1300)
 
 | | Datei |
 |---|---|
@@ -1315,6 +1315,7 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/items/grossblock_kern_8_km_1274.png" class="textur" width="48" height="48" alt=""> | `items/grossblock_kern_8_km_1274.png` |
 | <img src="bilder/texturen/items/grossblock_werkzeug_1269.png" class="textur" width="48" height="48" alt=""> | `items/grossblock_werkzeug_1269.png` |
 | <img src="bilder/texturen/items/grosse_frachtdrohne_1259.png" class="textur" width="48" height="48" alt=""> | `items/grosse_frachtdrohne_1259.png` |
+| <img src="bilder/texturen/items/grossteleskop_1372.png" class="textur" width="48" height="48" alt=""> | `items/grossteleskop_1372.png` |
 | <img src="bilder/texturen/items/gruener_farbstoff_1176.png" class="textur" width="48" height="48" alt=""> | `items/gruener_farbstoff_1176.png` |
 | <img src="bilder/texturen/items/gummi_1044.png" class="textur" width="48" height="48" alt=""> | `items/gummi_1044.png` |
 | <img src="bilder/texturen/items/gummihaube_1050.png" class="textur" width="48" height="48" alt=""> | `items/gummihaube_1050.png` |
