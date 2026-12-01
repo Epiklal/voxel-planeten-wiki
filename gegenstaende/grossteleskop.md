@@ -6,7 +6,7 @@ Das größte Linsenfernrohr steht seit 1897 in Yerkes (102 cm). Größere Telesk
 
 | Eigenschaft | Wert |
 |---|---|
-| Rechtsklick | hindurchschauen, bis 100 000-fach |
+| Rechtsklick | hindurchschauen, bis 1 000 000-fach |
 | Mit Suchliste | Planeten, Monde, Sterne, Nebel, Galaxien |
 |  | Richtet sich aus und führt das Ziel nach |
 

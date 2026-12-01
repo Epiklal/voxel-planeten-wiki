@@ -1,6 +1,6 @@
 # Alle Blöcke
 
-771 Stück, sortiert wie im Inventar.
+772 Stück, sortiert wie im Inventar.
 
 ## Baublöcke (408)
 
@@ -692,7 +692,7 @@
 | ![](bilder/bloecke/weisse_tulpe.png) | [Weiße Tulpe](bloecke/weisse_tulpe.md) |
 | ![](bilder/bloecke/ackerboden.png) | [Ackerboden](bloecke/ackerboden.md) |
 
-## Raumfahrt (91)
+## Raumfahrt (92)
 
 | | Name |
 |---|---|
@@ -787,4 +787,5 @@
 | ![](bilder/bloecke/ablaufsteuerung.png) | [Ablaufsteuerung](bloecke/ablaufsteuerung.md) |
 | ![](bilder/bloecke/platinenwerkbank.png) | [Platinenwerkbank](bloecke/platinenwerkbank.md) |
 | ![](bilder/bloecke/nebelsammler.png) | [Nebelsammler](bloecke/nebelsammler.md) |
+| ![](bilder/bloecke/bordteleskop.png) | [Bordteleskop](bloecke/bordteleskop.md) |
 

@@ -1,6 +1,6 @@
 # Texturen gesucht
 
-Viele Texturen in ExoGrid Industry sind noch mit KI erstellt. Wir wollen sie nach und nach durch gemalte Pixel-Texturen ersetzen und dabei auf die Community hören: Von 2180 Texturen sind noch 2180 mit KI gemacht.
+Viele Texturen in ExoGrid Industry sind noch mit KI erstellt. Wir wollen sie nach und nach durch gemalte Pixel-Texturen ersetzen und dabei auf die Community hören: Von 2183 Texturen sind noch 2183 mit KI gemacht.
 
 ## So machst du mit
 
@@ -33,7 +33,7 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/gui/platz.png" style="width:54px;height:54px" alt=""> | `gui/platz.png` | Platz im Inventar und in der Schnellleiste | 18 × 18 | 2 | – |
 | <img src="bilder/texturen/gui/platz_auswahl.png" style="width:60px;height:60px" alt=""> | `gui/platz_auswahl.png` | Gewählter Platz der Schnellleiste | 20 × 20 | 3 | – |
 
-## Blöcke (846)
+## Blöcke (849)
 
 | | Datei |
 |---|---|
@@ -142,6 +142,9 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/bloecke/bluehende_azalee_unten.png" class="textur" width="48" height="48" alt=""> | `bloecke/bluehende_azalee_unten.png` |
 | <img src="bilder/texturen/bloecke/bluehendes_azaleenlaub.png" class="textur" width="48" height="48" alt=""> | `bloecke/bluehendes_azaleenlaub.png` |
 | <img src="bilder/texturen/bloecke/borax.png" class="textur" width="48" height="48" alt=""> | `bloecke/borax.png` |
+| <img src="bilder/texturen/bloecke/bordteleskop_oben.png" class="textur" width="48" height="48" alt=""> | `bloecke/bordteleskop_oben.png` |
+| <img src="bilder/texturen/bloecke/bordteleskop_seite.png" class="textur" width="48" height="48" alt=""> | `bloecke/bordteleskop_seite.png` |
+| <img src="bilder/texturen/bloecke/bordteleskop_unten.png" class="textur" width="48" height="48" alt=""> | `bloecke/bordteleskop_unten.png` |
 | <img src="bilder/texturen/bloecke/braune_glasierte_keramik.png" class="textur" width="48" height="48" alt=""> | `bloecke/braune_glasierte_keramik.png` |
 | <img src="bilder/texturen/bloecke/braune_glasscheibe.png" class="textur" width="48" height="48" alt=""> | `bloecke/braune_glasscheibe.png` |
 | <img src="bilder/texturen/bloecke/braune_keramik.png" class="textur" width="48" height="48" alt=""> | `bloecke/braune_keramik.png` |

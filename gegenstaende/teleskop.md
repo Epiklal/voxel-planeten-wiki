@@ -8,5 +8,5 @@
 
 ## Verwendet für
 
-[Zielfernrohr 4×](../gegenstaende/zielfernrohr_4.md), [Zielfernrohr 8×](../gegenstaende/zielfernrohr_8.md), [Großteleskop](../gegenstaende/grossteleskop.md)
+[Zielfernrohr 4×](../gegenstaende/zielfernrohr_4.md), [Zielfernrohr 8×](../gegenstaende/zielfernrohr_8.md), [Bordteleskop](../bloecke/bordteleskop.md), [Großteleskop](../gegenstaende/grossteleskop.md)
 
