@@ -1,6 +1,6 @@
 # Alle Gegenstände
 
-814 Stück, sortiert wie im Inventar.
+815 Stück, sortiert wie im Inventar.
 
 ## Fabrik (22)
 
@@ -152,7 +152,7 @@
 | ![](bilder/gegenstaende/bewegungsmelder.png) | [Bewegungsmelder](gegenstaende/bewegungsmelder.md) |
 | ![](bilder/gegenstaende/eigene_platine.png) | [Eigene Platine](gegenstaende/eigene_platine.md) |
 
-## Werkzeuge (74)
+## Werkzeuge (75)
 
 | | Name |
 |---|---|
@@ -230,6 +230,7 @@
 | ![](bilder/gegenstaende/leere_trinkflasche.png) | [Leere Trinkflasche](gegenstaende/leere_trinkflasche.md) |
 | ![](bilder/gegenstaende/trinkflasche.png) | [Trinkflasche](gegenstaende/trinkflasche.md) |
 | ![](bilder/gegenstaende/grossteleskop.png) | [Großteleskop](gegenstaende/grossteleskop.md) |
+| ![](bilder/gegenstaende/fallschirm.png) | [Fallschirm](gegenstaende/fallschirm.md) |
 
 ## Rüstung (465)
 

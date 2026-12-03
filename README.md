@@ -42,8 +42,8 @@ Dieses Wiki wird aus den Daten des Spiels erzeugt – was hier steht, gilt genau
 - [Sonnensystem](sonnensystem.md) – Sonne, 8 Planeten, 9 Zwergplaneten
 - [Echte Exoplaneten](exoplaneten.md) – 43 Planeten um 18 fremde Sterne
 - [Alle Monde](monde.md) – 477 Monde
-- [Alle Blöcke](bloecke.md) – 772 Blöcke
-- [Alle Gegenstände](gegenstaende.md) – 814 Gegenstände, Maschinen und Bauteile
+- [Alle Blöcke](bloecke.md) – 778 Blöcke
+- [Alle Gegenstände](gegenstaende.md) – 815 Gegenstände, Maschinen und Bauteile
 - [Periodensystem](periodensystem.md) – alle 118 Elemente
 - [Legierungen](legierungen.md) – 42 Legierungen
 - [Reaktionen](reaktionen.md) – Chemie, Kernphysik und Metalle im Wasser

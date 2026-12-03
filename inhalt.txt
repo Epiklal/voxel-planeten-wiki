@@ -341,6 +341,12 @@ bloecke/meteoreisen.md	Meteoreisen	Block
 bloecke/kometeneis.md	Kometeneis	Block
 bloecke/nebelsammler.md	Nebelsammler	Block
 bloecke/bordteleskop.md	Bordteleskop	Block
+bloecke/fallschirmstoff_orange.md	Fallschirmstoff (orange)	Block
+bloecke/fallschirmstoff_weiss.md	Fallschirmstoff (weiß)	Block
+bloecke/fallschirmstoff_gebauscht_orange.md	Fallschirmstoff gebauscht (orange)	Block
+bloecke/fallschirmstoff_gebauscht_weiss.md	Fallschirmstoff gebauscht (weiß)	Block
+bloecke/fallschirmleinen_laengs.md	Fallschirmleinen (längs)	Block
+bloecke/fallschirmleinen_quer.md	Fallschirmleinen (quer)	Block
 gegenstaende/kohle.md	Kohle	Gegenstand
 elemente/eisenbarren.md	Eisenbarren	Element
 elemente/kupferbarren.md	Kupferbarren	Element
@@ -703,6 +709,7 @@ gegenstaende/rohes_fremdfleisch.md	Rohes Fremdfleisch	Gegenstand
 gegenstaende/gebratenes_fremdfleisch.md	Gebratenes Fremdfleisch	Gegenstand
 gegenstaende/fremdhaut.md	Fremdhaut	Gegenstand
 gegenstaende/grossteleskop.md	Großteleskop	Gegenstand
+gegenstaende/fallschirm.md	Fallschirm	Gegenstand
 elemente/wasserstoff.md	Wasserstoff	Element
 elemente/helium.md	Helium	Element
 elemente/lithium.md	Lithium	Element

@@ -1,6 +1,6 @@
 # Alle Blöcke
 
-772 Stück, sortiert wie im Inventar.
+778 Stück, sortiert wie im Inventar.
 
 ## Baublöcke (408)
 
@@ -415,7 +415,7 @@
 | ![](bilder/bloecke/notenblock.png) | [Notenblock](bloecke/notenblock.md) |
 | ![](bilder/bloecke/zielblock.png) | [Zielblock](bloecke/zielblock.md) |
 
-## Natur (272)
+## Natur (278)
 
 | | Name |
 |---|---|
@@ -608,6 +608,12 @@
 | ![](bilder/bloecke/kohliger_chondrit.png) | [Kohliger Chondrit](bloecke/kohliger_chondrit.md) |
 | ![](bilder/bloecke/meteoreisen.png) | [Meteoreisen](bloecke/meteoreisen.md) |
 | ![](bilder/bloecke/kometeneis.png) | [Kometeneis](bloecke/kometeneis.md) |
+| ![](bilder/bloecke/fallschirmstoff_orange.png) | [Fallschirmstoff (orange)](bloecke/fallschirmstoff_orange.md) |
+| ![](bilder/bloecke/fallschirmstoff_weiss.png) | [Fallschirmstoff (weiß)](bloecke/fallschirmstoff_weiss.md) |
+| ![](bilder/bloecke/fallschirmstoff_gebauscht_orange.png) | [Fallschirmstoff gebauscht (orange)](bloecke/fallschirmstoff_gebauscht_orange.md) |
+| ![](bilder/bloecke/fallschirmstoff_gebauscht_weiss.png) | [Fallschirmstoff gebauscht (weiß)](bloecke/fallschirmstoff_gebauscht_weiss.md) |
+| ![](bilder/bloecke/fallschirmleinen_laengs.png) | [Fallschirmleinen (längs)](bloecke/fallschirmleinen_laengs.md) |
+| ![](bilder/bloecke/fallschirmleinen_quer.png) | [Fallschirmleinen (quer)](bloecke/fallschirmleinen_quer.md) |
 | ![](bilder/bloecke/akaziensetzling.png) | [Akaziensetzling](bloecke/akaziensetzling.md) |
 | ![](bilder/bloecke/akazienholz.png) | [Akazienholz](bloecke/akazienholz.md) |
 | ![](bilder/bloecke/zierlauch.png) | [Zierlauch](bloecke/zierlauch.md) |

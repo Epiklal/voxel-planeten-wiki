@@ -1,6 +1,6 @@
 # Texturen gesucht
 
-Viele Texturen in ExoGrid Industry sind noch mit KI erstellt. Wir wollen sie nach und nach durch gemalte Pixel-Texturen ersetzen und dabei auf die Community hören: Von 2183 Texturen sind noch 2183 mit KI gemacht.
+Viele Texturen in ExoGrid Industry sind noch mit KI erstellt. Wir wollen sie nach und nach durch gemalte Pixel-Texturen ersetzen und dabei auf die Community hören: Von 2190 Texturen sind noch 2190 mit KI gemacht.
 
 ## So machst du mit
 
@@ -33,7 +33,7 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/gui/platz.png" style="width:54px;height:54px" alt=""> | `gui/platz.png` | Platz im Inventar und in der Schnellleiste | 18 × 18 | 2 | – |
 | <img src="bilder/texturen/gui/platz_auswahl.png" style="width:60px;height:60px" alt=""> | `gui/platz_auswahl.png` | Gewählter Platz der Schnellleiste | 20 × 20 | 3 | – |
 
-## Blöcke (849)
+## Blöcke (855)
 
 | | Datei |
 |---|---|
@@ -241,6 +241,12 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/bloecke/fackel.png" class="textur" width="48" height="48" alt=""> | `bloecke/fackel.png` |
 | <img src="bilder/texturen/bloecke/fackellilie.png" class="textur" width="48" height="48" alt=""> | `bloecke/fackellilie.png` |
 | <img src="bilder/texturen/bloecke/fahnenmast.png" class="textur" width="48" height="48" alt=""> | `bloecke/fahnenmast.png` |
+| <img src="bilder/texturen/bloecke/fallschirmleinen_laengs.png" class="textur" width="48" height="48" alt=""> | `bloecke/fallschirmleinen_laengs.png` |
+| <img src="bilder/texturen/bloecke/fallschirmleinen_quer.png" class="textur" width="48" height="48" alt=""> | `bloecke/fallschirmleinen_quer.png` |
+| <img src="bilder/texturen/bloecke/fallschirmstoff_gebauscht_orange.png" class="textur" width="48" height="48" alt=""> | `bloecke/fallschirmstoff_gebauscht_orange.png` |
+| <img src="bilder/texturen/bloecke/fallschirmstoff_gebauscht_weiss.png" class="textur" width="48" height="48" alt=""> | `bloecke/fallschirmstoff_gebauscht_weiss.png` |
+| <img src="bilder/texturen/bloecke/fallschirmstoff_orange.png" class="textur" width="48" height="48" alt=""> | `bloecke/fallschirmstoff_orange.png` |
+| <img src="bilder/texturen/bloecke/fallschirmstoff_weiss.png" class="textur" width="48" height="48" alt=""> | `bloecke/fallschirmstoff_weiss.png` |
 | <img src="bilder/texturen/bloecke/farn.png" class="textur" width="48" height="48" alt=""> | `bloecke/farn.png` |
 | <img src="bilder/texturen/bloecke/feinwaegeplatte.png" class="textur" width="48" height="48" alt=""> | `bloecke/feinwaegeplatte.png` |
 | <img src="bilder/texturen/bloecke/fester_schlamm.png" class="textur" width="48" height="48" alt=""> | `bloecke/fester_schlamm.png` |
@@ -887,7 +893,7 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/bloecke/zirkon.png" class="textur" width="48" height="48" alt=""> | `bloecke/zirkon.png` |
 | <img src="bilder/texturen/bloecke/zuckerrohr.png" class="textur" width="48" height="48" alt=""> | `bloecke/zuckerrohr.png` |
 
-## Gegenstände (1300)
+## Gegenstände (1301)
 
 | | Datei |
 |---|---|
@@ -1226,6 +1232,7 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/items/europiumstiefel_3510.png" class="textur" width="48" height="48" alt=""> | `items/europiumstiefel_3510.png` |
 | <img src="bilder/texturen/items/faden_1220.png" class="textur" width="48" height="48" alt=""> | `items/faden_1220.png` |
 | <img src="bilder/texturen/items/fallschacht_1032.png" class="textur" width="48" height="48" alt=""> | `items/fallschacht_1032.png` |
+| <img src="bilder/texturen/items/fallschirm_1373.png" class="textur" width="48" height="48" alt=""> | `items/fallschirm_1373.png` |
 | <img src="bilder/texturen/items/farbkabel_blau_1317.png" class="textur" width="48" height="48" alt=""> | `items/farbkabel_blau_1317.png` |
 | <img src="bilder/texturen/items/farbkabel_braun_1318.png" class="textur" width="48" height="48" alt=""> | `items/farbkabel_braun_1318.png` |
 | <img src="bilder/texturen/items/farbkabel_gelb_1310.png" class="textur" width="48" height="48" alt=""> | `items/farbkabel_gelb_1310.png` |

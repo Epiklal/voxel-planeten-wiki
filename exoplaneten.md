@@ -107,7 +107,7 @@ Im Suchfeld der Galaxiekarte kann man auch nach Eigenschaften fragen, zum Beispi
 
 | Planet | Masse | Radius | Umlauf | Entdeckt | Besonderes |
 |---|---|---|---|---|---|
-| J1407 b | 9,44 Jupitermassen | etwa 0,91 Jupiterradien | 16,7 Jahre | 2012 · Ringfinsternis | Riesige Ringe: über 37 Stück bis 90 Millionen km weit, 200-mal größer als Saturns; verdunkelten 2007 ihren Stern 56 Tage lang |
+| J1407 b | 9,44 Jupitermassen | etwa 0,91 Jupiterradien | 16,7 Jahre | 2012 · Ringfinsternis | Riesige Ringe: über 37 Stück bis 90 Millionen km weit, 200-mal größer als Saturns; verdunkelten 2007 56 Tage lang ihren Stern |
 
 ## Kepler-186 (580 Lichtjahre)
 

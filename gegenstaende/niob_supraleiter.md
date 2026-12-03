@@ -16,7 +16,7 @@
 |  | Ohm-Werte im Kabelfenster ein-/ausschaltbar |
 |  | Nennstrom und Kühlung hängen vom Planeten ab |
 | Gekühlt | Widerstand 0,0182 · praktisch verlustfrei |
-| Supraleitung unter | 9.25 K · Helium-Kühler nötig |
+| Supraleitung unter | 9,25 K · Helium-Kühler nötig |
 | Bei Wärme oder Überstrom | Quench, normaler Widerstand |
 
 ## Herstellen
