@@ -1,6 +1,6 @@
 # Alle Blöcke
 
-778 Stück, sortiert wie im Inventar.
+675 Stück, sortiert wie im Inventar.
 
 ## Baublöcke (408)
 
@@ -415,7 +415,7 @@
 | ![](bilder/bloecke/notenblock.png) | [Notenblock](bloecke/notenblock.md) |
 | ![](bilder/bloecke/zielblock.png) | [Zielblock](bloecke/zielblock.md) |
 
-## Natur (278)
+## Natur (220)
 
 | | Name |
 |---|---|
@@ -471,12 +471,6 @@
 | ![](bilder/bloecke/uranerz.png) | [Uranerz](bloecke/uranerz.md) |
 | ![](bilder/bloecke/ilmenit.png) | [Ilmenit](bloecke/ilmenit.md) |
 | ![](bilder/bloecke/fliessendes_wasser.png) | [Fließendes Wasser](bloecke/fliessendes_wasser.md) |
-| ![](bilder/bloecke/fliessendes_wasser_2.png) | [Fließendes Wasser](bloecke/fliessendes_wasser_2.md) |
-| ![](bilder/bloecke/fliessendes_wasser_3.png) | [Fließendes Wasser](bloecke/fliessendes_wasser_3.md) |
-| ![](bilder/bloecke/fliessendes_wasser_4.png) | [Fließendes Wasser](bloecke/fliessendes_wasser_4.md) |
-| ![](bilder/bloecke/fliessendes_wasser_5.png) | [Fließendes Wasser](bloecke/fliessendes_wasser_5.md) |
-| ![](bilder/bloecke/fliessendes_wasser_6.png) | [Fließendes Wasser](bloecke/fliessendes_wasser_6.md) |
-| ![](bilder/bloecke/fliessendes_wasser_7.png) | [Fließendes Wasser](bloecke/fliessendes_wasser_7.md) |
 | ![](bilder/bloecke/bauwerk.png) | [Bauwerk](bloecke/bauwerk.md) |
 | ![](bilder/bloecke/kohlevorkommen.png) | [Kohlevorkommen](bloecke/kohlevorkommen.md) |
 | ![](bilder/bloecke/eisenvorkommen.png) | [Eisenvorkommen](bloecke/eisenvorkommen.md) |
@@ -523,67 +517,17 @@
 | ![](bilder/bloecke/venus_metallfrost.png) | [Venus-Metallfrost](bloecke/venus_metallfrost.md) |
 | ![](bilder/bloecke/wolken_goldgelb.png) | [Wolken (goldgelb)](bloecke/wolken_goldgelb.md) |
 | ![](bilder/bloecke/flusswasser.png) | [Flusswasser](bloecke/flusswasser.md) |
-| ![](bilder/bloecke/fahnenmast_2.png) | [Fahnenmast](bloecke/fahnenmast_2.md) |
-| ![](bilder/bloecke/fahnenmast_3.png) | [Fahnenmast](bloecke/fahnenmast_3.md) |
-| ![](bilder/bloecke/fahnenmast_4.png) | [Fahnenmast](bloecke/fahnenmast_4.md) |
-| ![](bilder/bloecke/wandbanner_2.png) | [Wandbanner](bloecke/wandbanner_2.md) |
-| ![](bilder/bloecke/wandbanner_3.png) | [Wandbanner](bloecke/wandbanner_3.md) |
-| ![](bilder/bloecke/wandbanner_4.png) | [Wandbanner](bloecke/wandbanner_4.md) |
-| ![](bilder/bloecke/flaggenlack_2.png) | [Flaggenlack](bloecke/flaggenlack_2.md) |
-| ![](bilder/bloecke/flaggenlack_3.png) | [Flaggenlack](bloecke/flaggenlack_3.md) |
-| ![](bilder/bloecke/flaggenlack_4.png) | [Flaggenlack](bloecke/flaggenlack_4.md) |
 | ![](bilder/bloecke/kryobox.png) | [Kryobox](bloecke/kryobox.md) |
-| ![](bilder/bloecke/fahnenmast_5.png) | [Fahnenmast](bloecke/fahnenmast_5.md) |
-| ![](bilder/bloecke/fahnenmast_6.png) | [Fahnenmast](bloecke/fahnenmast_6.md) |
-| ![](bilder/bloecke/flaggenlack_5.png) | [Flaggenlack](bloecke/flaggenlack_5.md) |
-| ![](bilder/bloecke/flaggenlack_6.png) | [Flaggenlack](bloecke/flaggenlack_6.md) |
-| ![](bilder/bloecke/flaggenlack_7.png) | [Flaggenlack](bloecke/flaggenlack_7.md) |
-| ![](bilder/bloecke/flaggenlack_8.png) | [Flaggenlack](bloecke/flaggenlack_8.md) |
 | ![](bilder/bloecke/glockenblume.png) | [Glockenblume](bloecke/glockenblume.md) |
 | ![](bilder/bloecke/schafgarbe.png) | [Schafgarbe](bloecke/schafgarbe.md) |
 | ![](bilder/bloecke/distel.png) | [Distel](bloecke/distel.md) |
 | ![](bilder/bloecke/heidekraut.png) | [Heidekraut](bloecke/heidekraut.md) |
 | ![](bilder/bloecke/wollgras.png) | [Wollgras](bloecke/wollgras.md) |
 | ![](bilder/bloecke/rohrkolben.png) | [Rohrkolben](bloecke/rohrkolben.md) |
-| ![](bilder/bloecke/rohrkolben_2.png) | [Rohrkolben](bloecke/rohrkolben_2.md) |
 | ![](bilder/bloecke/lupine.png) | [Lupine](bloecke/lupine.md) |
-| ![](bilder/bloecke/lupine_2.png) | [Lupine](bloecke/lupine_2.md) |
 | ![](bilder/bloecke/rotes_herbstlaub.png) | [Rotes Herbstlaub](bloecke/rotes_herbstlaub.md) |
 | ![](bilder/bloecke/oranges_herbstlaub.png) | [Oranges Herbstlaub](bloecke/oranges_herbstlaub.md) |
 | ![](bilder/bloecke/gelbes_herbstlaub.png) | [Gelbes Herbstlaub](bloecke/gelbes_herbstlaub.md) |
-| ![](bilder/bloecke/drehkranz_2.png) | [Drehkranz](bloecke/drehkranz_2.md) |
-| ![](bilder/bloecke/drehkranz_3.png) | [Drehkranz](bloecke/drehkranz_3.md) |
-| ![](bilder/bloecke/drehkranz_4.png) | [Drehkranz](bloecke/drehkranz_4.md) |
-| ![](bilder/bloecke/drehkranz_5.png) | [Drehkranz](bloecke/drehkranz_5.md) |
-| ![](bilder/bloecke/drehkranz_6.png) | [Drehkranz](bloecke/drehkranz_6.md) |
-| ![](bilder/bloecke/hubzylinder_2.png) | [Hubzylinder](bloecke/hubzylinder_2.md) |
-| ![](bilder/bloecke/hubzylinder_3.png) | [Hubzylinder](bloecke/hubzylinder_3.md) |
-| ![](bilder/bloecke/hubzylinder_4.png) | [Hubzylinder](bloecke/hubzylinder_4.md) |
-| ![](bilder/bloecke/hubzylinder_5.png) | [Hubzylinder](bloecke/hubzylinder_5.md) |
-| ![](bilder/bloecke/hubzylinder_6.png) | [Hubzylinder](bloecke/hubzylinder_6.md) |
-| ![](bilder/bloecke/scharnier_2.png) | [Scharnier](bloecke/scharnier_2.md) |
-| ![](bilder/bloecke/scharnier_3.png) | [Scharnier](bloecke/scharnier_3.md) |
-| ![](bilder/bloecke/scharnier_4.png) | [Scharnier](bloecke/scharnier_4.md) |
-| ![](bilder/bloecke/scharnier_5.png) | [Scharnier](bloecke/scharnier_5.md) |
-| ![](bilder/bloecke/scharnier_6.png) | [Scharnier](bloecke/scharnier_6.md) |
-| ![](bilder/bloecke/scharnier_7.png) | [Scharnier](bloecke/scharnier_7.md) |
-| ![](bilder/bloecke/scharnier_8.png) | [Scharnier](bloecke/scharnier_8.md) |
-| ![](bilder/bloecke/scharnier_9.png) | [Scharnier](bloecke/scharnier_9.md) |
-| ![](bilder/bloecke/scharnier_10.png) | [Scharnier](bloecke/scharnier_10.md) |
-| ![](bilder/bloecke/scharnier_11.png) | [Scharnier](bloecke/scharnier_11.md) |
-| ![](bilder/bloecke/scharnier_12.png) | [Scharnier](bloecke/scharnier_12.md) |
-| ![](bilder/bloecke/scharnier_13.png) | [Scharnier](bloecke/scharnier_13.md) |
-| ![](bilder/bloecke/scharnier_14.png) | [Scharnier](bloecke/scharnier_14.md) |
-| ![](bilder/bloecke/scharnier_15.png) | [Scharnier](bloecke/scharnier_15.md) |
-| ![](bilder/bloecke/scharnier_16.png) | [Scharnier](bloecke/scharnier_16.md) |
-| ![](bilder/bloecke/scharnier_17.png) | [Scharnier](bloecke/scharnier_17.md) |
-| ![](bilder/bloecke/scharnier_18.png) | [Scharnier](bloecke/scharnier_18.md) |
-| ![](bilder/bloecke/scharnier_19.png) | [Scharnier](bloecke/scharnier_19.md) |
-| ![](bilder/bloecke/scharnier_20.png) | [Scharnier](bloecke/scharnier_20.md) |
-| ![](bilder/bloecke/scharnier_21.png) | [Scharnier](bloecke/scharnier_21.md) |
-| ![](bilder/bloecke/scharnier_22.png) | [Scharnier](bloecke/scharnier_22.md) |
-| ![](bilder/bloecke/scharnier_23.png) | [Scharnier](bloecke/scharnier_23.md) |
-| ![](bilder/bloecke/scharnier_24.png) | [Scharnier](bloecke/scharnier_24.md) |
 | ![](bilder/bloecke/eichenast.png) | [Eichenast](bloecke/eichenast.md) |
 | ![](bilder/bloecke/eichenzweig.png) | [Eichenzweig](bloecke/eichenzweig.md) |
 | ![](bilder/bloecke/birkenast.png) | [Birkenast](bloecke/birkenast.md) |
@@ -600,8 +544,6 @@
 | ![](bilder/bloecke/kirschzweig.png) | [Kirschzweig](bloecke/kirschzweig.md) |
 | ![](bilder/bloecke/mangrovenast.png) | [Mangrovenast](bloecke/mangrovenast.md) |
 | ![](bilder/bloecke/mangrovenzweig.png) | [Mangrovenzweig](bloecke/mangrovenzweig.md) |
-| ![](bilder/bloecke/schalter_2.png) | [Schalter](bloecke/schalter_2.md) |
-| ![](bilder/bloecke/taster_2.png) | [Taster](bloecke/taster_2.md) |
 | ![](bilder/bloecke/fremdkristall.png) | [Fremdkristall](bloecke/fremdkristall.md) |
 | ![](bilder/bloecke/leuchtkristall.png) | [Leuchtkristall](bloecke/leuchtkristall.md) |
 | ![](bilder/bloecke/chondrit.png) | [Chondrit](bloecke/chondrit.md) |
@@ -698,29 +640,14 @@
 | ![](bilder/bloecke/weisse_tulpe.png) | [Weiße Tulpe](bloecke/weisse_tulpe.md) |
 | ![](bilder/bloecke/ackerboden.png) | [Ackerboden](bloecke/ackerboden.md) |
 
-## Raumfahrt (92)
+## Raumfahrt (47)
 
 | | Name |
 |---|---|
 | ![](bilder/bloecke/schiffskern.png) | [Schiffskern](bloecke/schiffskern.md) |
 | ![](bilder/bloecke/cockpit.png) | [Cockpit](bloecke/cockpit.md) |
-| ![](bilder/bloecke/cockpit_2.png) | [Cockpit](bloecke/cockpit_2.md) |
-| ![](bilder/bloecke/cockpit_3.png) | [Cockpit](bloecke/cockpit_3.md) |
-| ![](bilder/bloecke/cockpit_4.png) | [Cockpit](bloecke/cockpit_4.md) |
-| ![](bilder/bloecke/cockpit_5.png) | [Cockpit](bloecke/cockpit_5.md) |
-| ![](bilder/bloecke/cockpit_6.png) | [Cockpit](bloecke/cockpit_6.md) |
 | ![](bilder/bloecke/raketentriebwerk.png) | [Raketentriebwerk](bloecke/raketentriebwerk.md) |
-| ![](bilder/bloecke/raketentriebwerk_2.png) | [Raketentriebwerk](bloecke/raketentriebwerk_2.md) |
-| ![](bilder/bloecke/raketentriebwerk_3.png) | [Raketentriebwerk](bloecke/raketentriebwerk_3.md) |
-| ![](bilder/bloecke/raketentriebwerk_4.png) | [Raketentriebwerk](bloecke/raketentriebwerk_4.md) |
-| ![](bilder/bloecke/raketentriebwerk_5.png) | [Raketentriebwerk](bloecke/raketentriebwerk_5.md) |
-| ![](bilder/bloecke/raketentriebwerk_6.png) | [Raketentriebwerk](bloecke/raketentriebwerk_6.md) |
 | ![](bilder/bloecke/ionentriebwerk.png) | [Ionentriebwerk](bloecke/ionentriebwerk.md) |
-| ![](bilder/bloecke/ionentriebwerk_2.png) | [Ionentriebwerk](bloecke/ionentriebwerk_2.md) |
-| ![](bilder/bloecke/ionentriebwerk_3.png) | [Ionentriebwerk](bloecke/ionentriebwerk_3.md) |
-| ![](bilder/bloecke/ionentriebwerk_4.png) | [Ionentriebwerk](bloecke/ionentriebwerk_4.md) |
-| ![](bilder/bloecke/ionentriebwerk_5.png) | [Ionentriebwerk](bloecke/ionentriebwerk_5.md) |
-| ![](bilder/bloecke/ionentriebwerk_6.png) | [Ionentriebwerk](bloecke/ionentriebwerk_6.md) |
 | ![](bilder/bloecke/kreisel.png) | [Kreisel](bloecke/kreisel.md) |
 | ![](bilder/bloecke/leichter_rumpf.png) | [Leichter Rumpf](bloecke/leichter_rumpf.md) |
 | ![](bilder/bloecke/schwerer_rumpf.png) | [Schwerer Rumpf](bloecke/schwerer_rumpf.md) |
@@ -732,49 +659,19 @@
 | ![](bilder/bloecke/fusionsreaktor.png) | [Fusionsreaktor](bloecke/fusionsreaktor.md) |
 | ![](bilder/bloecke/plasmaroehre.png) | [Plasmaröhre](bloecke/plasmaroehre.md) |
 | ![](bilder/bloecke/plasmatriebwerk.png) | [Plasmatriebwerk](bloecke/plasmatriebwerk.md) |
-| ![](bilder/bloecke/plasmatriebwerk_2.png) | [Plasmatriebwerk](bloecke/plasmatriebwerk_2.md) |
-| ![](bilder/bloecke/plasmatriebwerk_3.png) | [Plasmatriebwerk](bloecke/plasmatriebwerk_3.md) |
-| ![](bilder/bloecke/plasmatriebwerk_4.png) | [Plasmatriebwerk](bloecke/plasmatriebwerk_4.md) |
-| ![](bilder/bloecke/plasmatriebwerk_5.png) | [Plasmatriebwerk](bloecke/plasmatriebwerk_5.md) |
-| ![](bilder/bloecke/plasmatriebwerk_6.png) | [Plasmatriebwerk](bloecke/plasmatriebwerk_6.md) |
 | ![](bilder/bloecke/schwerkraftkern.png) | [Schwerkraftkern](bloecke/schwerkraftkern.md) |
 | ![](bilder/bloecke/warpantrieb.png) | [Warpantrieb](bloecke/warpantrieb.md) |
 | ![](bilder/bloecke/rad.png) | [Rad](bloecke/rad.md) |
 | ![](bilder/bloecke/motor.png) | [Motor](bloecke/motor.md) |
 | ![](bilder/bloecke/elektromotor.png) | [Elektromotor](bloecke/elektromotor.md) |
 | ![](bilder/bloecke/schiffsschraube.png) | [Schiffsschraube](bloecke/schiffsschraube.md) |
-| ![](bilder/bloecke/schiffsschraube_2.png) | [Schiffsschraube](bloecke/schiffsschraube_2.md) |
-| ![](bilder/bloecke/schiffsschraube_3.png) | [Schiffsschraube](bloecke/schiffsschraube_3.md) |
-| ![](bilder/bloecke/schiffsschraube_4.png) | [Schiffsschraube](bloecke/schiffsschraube_4.md) |
-| ![](bilder/bloecke/schiffsschraube_5.png) | [Schiffsschraube](bloecke/schiffsschraube_5.md) |
-| ![](bilder/bloecke/schiffsschraube_6.png) | [Schiffsschraube](bloecke/schiffsschraube_6.md) |
 | ![](bilder/bloecke/ruder.png) | [Ruder](bloecke/ruder.md) |
 | ![](bilder/bloecke/sitz.png) | [Sitz](bloecke/sitz.md) |
-| ![](bilder/bloecke/sitz_2.png) | [Sitz](bloecke/sitz_2.md) |
-| ![](bilder/bloecke/sitz_3.png) | [Sitz](bloecke/sitz_3.md) |
-| ![](bilder/bloecke/sitz_4.png) | [Sitz](bloecke/sitz_4.md) |
-| ![](bilder/bloecke/sitz_5.png) | [Sitz](bloecke/sitz_5.md) |
-| ![](bilder/bloecke/sitz_6.png) | [Sitz](bloecke/sitz_6.md) |
 | ![](bilder/bloecke/schiffskanone.png) | [Schiffskanone](bloecke/schiffskanone.md) |
-| ![](bilder/bloecke/schiffskanone_2.png) | [Schiffskanone](bloecke/schiffskanone_2.md) |
-| ![](bilder/bloecke/schiffskanone_3.png) | [Schiffskanone](bloecke/schiffskanone_3.md) |
-| ![](bilder/bloecke/schiffskanone_4.png) | [Schiffskanone](bloecke/schiffskanone_4.md) |
-| ![](bilder/bloecke/schiffskanone_5.png) | [Schiffskanone](bloecke/schiffskanone_5.md) |
-| ![](bilder/bloecke/schiffskanone_6.png) | [Schiffskanone](bloecke/schiffskanone_6.md) |
 | ![](bilder/bloecke/raketenwerfer.png) | [Raketenwerfer](bloecke/raketenwerfer.md) |
-| ![](bilder/bloecke/raketenwerfer_2.png) | [Raketenwerfer](bloecke/raketenwerfer_2.md) |
-| ![](bilder/bloecke/raketenwerfer_3.png) | [Raketenwerfer](bloecke/raketenwerfer_3.md) |
-| ![](bilder/bloecke/raketenwerfer_4.png) | [Raketenwerfer](bloecke/raketenwerfer_4.md) |
-| ![](bilder/bloecke/raketenwerfer_5.png) | [Raketenwerfer](bloecke/raketenwerfer_5.md) |
-| ![](bilder/bloecke/raketenwerfer_6.png) | [Raketenwerfer](bloecke/raketenwerfer_6.md) |
 | ![](bilder/bloecke/schildgenerator.png) | [Schildgenerator](bloecke/schildgenerator.md) |
 | ![](bilder/bloecke/landeplattform.png) | [Landeplattform](bloecke/landeplattform.md) |
 | ![](bilder/bloecke/wasserstofftriebwerk.png) | [Wasserstofftriebwerk](bloecke/wasserstofftriebwerk.md) |
-| ![](bilder/bloecke/wasserstofftriebwerk_2.png) | [Wasserstofftriebwerk](bloecke/wasserstofftriebwerk_2.md) |
-| ![](bilder/bloecke/wasserstofftriebwerk_3.png) | [Wasserstofftriebwerk](bloecke/wasserstofftriebwerk_3.md) |
-| ![](bilder/bloecke/wasserstofftriebwerk_4.png) | [Wasserstofftriebwerk](bloecke/wasserstofftriebwerk_4.md) |
-| ![](bilder/bloecke/wasserstofftriebwerk_5.png) | [Wasserstofftriebwerk](bloecke/wasserstofftriebwerk_5.md) |
-| ![](bilder/bloecke/wasserstofftriebwerk_6.png) | [Wasserstofftriebwerk](bloecke/wasserstofftriebwerk_6.md) |
 | ![](bilder/bloecke/intergalaktischer_antrieb.png) | [Intergalaktischer Antrieb](bloecke/intergalaktischer_antrieb.md) |
 | ![](bilder/bloecke/dyson_kollektor.png) | [Dyson-Kollektor](bloecke/dyson_kollektor.md) |
 | ![](bilder/bloecke/schiffsflutlicht.png) | [Schiffsflutlicht](bloecke/schiffsflutlicht.md) |

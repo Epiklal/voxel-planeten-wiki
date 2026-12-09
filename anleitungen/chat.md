@@ -41,3 +41,64 @@ Jeder Spieler hat einen **Rang**: Spieler, Unterstützer, Moderator oder Admin. 
 | /pvp [an\|aus]                                     | Admin        | Ob sich Spieler gegenseitig verletzen können                                       |
 | /speichern                                         | Admin        | Welt speichern                                                                     |
 | /absturztest panik\|faden\|abbruch\|speicher\|stapel\|haenger | alle | Absichtlicher Absturz ohne Speichern zum Ausprobieren des Fensters Bug Report: Panik, Hintergrundfaden stirbt, hartes Abbrechen, Speicherzugriffsfehler, Stapelüberlauf, Hänger (dann per Task-Manager beenden) |
+
+## Alle Befehle
+
+Die vollständige Liste, wie das Spiel sie kennt (`/hilfe Befehl` zeigt dasselbe im Spiel).
+
+| Befehl | Andere Namen | Wer | Was |
+| --- | --- | --- | --- |
+| /hilfe [Befehl] | /help, /? | alle | Zeigt, welche Befehle du benutzen darfst |
+| /liste | /list, /spieler | alle | Wer gerade spielt, mit Rang und Spielmodus |
+| /msg &lt;Spieler&gt; &lt;Text&gt; | /tell, /w, /whisper, /flüstern | alle | Private Nachricht |
+| /dyson [team\|alle] | /dysonschwarm | alle | Dein Dyson-Schwarm in jedem Sternsystem; Admins stellen ein, ob jedes Team seinen eigenen hat oder alle ihn teilen |
+| /piratenquartier | /piratebase, /piratennest | alle | Wo die Piraten ihr Hauptquartier und ihre Außenposten haben (Galaxiekarte) – gefährlich: dort schicken sie dir immer neue Jäger entgegen |
+| /ich &lt;Text&gt; | /me | alle | "* Name Text" an alle (z. B. /ich winkt) |
+| /rang [Spieler] | /rank | alle | Zeigt den Rang (Admins: /rang &lt;Spieler&gt; &lt;Rang&gt;) |
+| /regeln | /rules | alle | Spielmodus, Schwierigkeit, was beim Tod passiert, PvP |
+| /verwarnungen [Spieler] | /warnings | alle | Deine Verwarnungen (Unterstützer und höher: auch die anderer Spieler) |
+| /team [gründen &lt;Name&gt; \| einladen &lt;Spieler&gt; \| beitreten &lt;Name&gt; \| ablehnen \| verlassen \| rauswerfen &lt;Spieler&gt;] | /teams | alle | Teams: Wer im selben Team ist, sieht immer, wo die anderen sind und wo sie gestorben sind |
+| /schiffname &lt;Name&gt; | /shipname | alle | Dein Schiff umbenennen (das du steuerst oder auf dem du stehst) |
+| /station [an\|aus\|bahn\|still\|frei] |  | alle | Dein Schiff zur Raumstation erklären (Andockziel, auf der Karte, Warpziel) – ohne an/aus: umschalten. bahn: kreist fest wie ein Mond, still: steht still im All, frei: fliegt wieder selbst |
+| /bereich 1\|2\|füllen &lt;Block&gt;\|leeren | /area | alle | Bauhilfe auf deinem Schiff: 1 und 2 markieren die Ecken (der Block, auf dem du stehst), füllen setzt den Block überall dazwischen, wo nichts ist (im Überleben aus dem Inventar), leeren räumt aus (Kreativ); höchstens 250 000 Blöcke auf einmal |
+| /wo | /pos, /where | alle | Wo du bist: Körper, Würfelseite, Block und Breite/Länge |
+| /standort [an\|aus] | /location | alle | Deinen Standort für alle freigeben (ohne an/aus: umschalten) |
+| /wegpunkt [setzen &lt;Name&gt; \| löschen &lt;Name&gt; \| teilen &lt;Name&gt; [Spieler\|team\|alle] \| umbenennen &lt;Name&gt; &lt;Neu&gt; \| liste] | /waypoint, /wp | alle | Wegpunkte hier setzen, löschen, teilen – im Bild und auf der Karte (M); Leerzeichen im Namen als _ |
+| /zeit [set day\|noon\|night\|midnight \| add &lt;Stunden&gt; \| query] | /time | alle | Zeigt die Spielzeit; Admins stellen sie (set day = Morgen hier) |
+| /stumm &lt;Spieler&gt; [Minuten] | /mute | Unterstützer | Spieler darf nicht mehr schreiben (Standard: 10 Minuten) |
+| /laut &lt;Spieler&gt; | /unmute | Unterstützer | Spieler darf wieder schreiben |
+| /tp &lt;Spieler&gt; \| &lt;x&gt; &lt;y&gt; &lt;z&gt; \| geo &lt;Breite&gt; &lt;Länge&gt; [Höhe] \| seite &lt;0–5&gt; &lt;x&gt; &lt;y&gt; &lt;z&gt; \| körper &lt;Name&gt; [&lt;Breite&gt; &lt;Länge&gt;] (Admins auch mit &lt;Spieler&gt; davor) | /teleport | Unterstützer | Zu einem Spieler oder an eine Stelle (x, z = Block auf der Würfelseite, y = Höhe; an einer Station: Block der Station; ~ = hier, ~5 = 5 weiter). geo: Breite/Länge in Grad (Süden und Westen negativ), auf den Boden, Höhe = Meter darüber; körper: auf einen anderen Planeten oder Mond (Leerzeichen als _), ohne Breite/Länge auf Land bei Mittag. /wo zeigt, wo du bist |
+| /kick &lt;Spieler&gt; [Grund] | /rauswerfen | Moderator | Spieler rauswerfen |
+| /ban &lt;Spieler&gt; [Grund] | /sperren | Moderator | Spieler sperren (auch wenn er nicht da ist) |
+| /entsperren &lt;Spieler&gt; | /pardon, /unban | Moderator | Sperre aufheben |
+| /gesperrt | /banlist | Moderator | Liste der gesperrten Spieler |
+| /verwarnen &lt;Spieler&gt; [Grund] | /warn | Moderator | Spieler verwarnen (zählt mit, siehe /verwarnungen) |
+| /tphier &lt;Spieler&gt; | /tphere | Moderator | Spieler zu dir holen |
+| /spielmodus &lt;Modus&gt; [Spieler] | /gamemode, /gm | Moderator | überleben, kreativ, abenteuer, zuschauer (auch 0–3 und englisch); andere: nur Admins |
+| /sag &lt;Text&gt; | /say | Moderator | Nachricht an alle in Gelb, mit deinem Namen |
+| /seed | /samen | Moderator | Zeigt den Seed der Welt |
+| /standardmodus &lt;Modus&gt; | /defaultgamemode | Admin | Spielmodus für neue Spieler |
+| /gib &lt;Spieler&gt; &lt;Gegenstand&gt; [Anzahl] | /give | Admin | Gegenstand geben (Name wie im Inventar, Leerzeichen als _) |
+| /beschwören &lt;Wesen&gt; [Anzahl] | /summon, /beschwoeren | Admin | Tier oder Monster vor dir erscheinen lassen (Kuh, Schwein, Schaf, Huhn, Sprengling, Spinne) |
+| /leeren [Spieler] [Gegenstand] | /clear | Admin | Inventar leeren (oder nur diesen Gegenstand) |
+| /verwarnungenloeschen &lt;Spieler&gt; | /clearwarnings | Admin | Alle Verwarnungen eines Spielers löschen |
+| /heilen [Spieler] | /heal | Admin | Volle Lebenspunkte |
+| /töten [Spieler] | /kill, /toeten | Admin | Spieler sterben lassen |
+| /zeitsetzen &lt;Faktor&gt;, jetzt, vor &lt;h&gt; oder zurück &lt;h&gt; | /settime | Admin | Zeitraffer (0 = anhalten), auf echte Zeit stellen, vor- oder zurückspringen |
+| /setzerang &lt;Spieler&gt; &lt;Rang&gt; (/op &lt;Spieler&gt;, /deop &lt;Spieler&gt;) | /setrank, /op, /deop | Admin | Rang vergeben: spieler, unterstützer, moderator, admin |
+| /schwierigkeit &lt;Stufe&gt; | /difficulty | Admin | leicht, normal, schwer, hardcore |
+| /beimtod &lt;Regel&gt; | /deathrule | Admin | alles, kiste, werkzeuge oder nichts |
+| /pvp [an\|aus] |  | Admin | Ob sich Spieler gegenseitig verletzen können (in einer PvP-Welt sehen Admins nur im Kreativmodus, wo alle sind) |
+| /piraten [aus\|neutral\|einfach\|mittel\|schwer\|sehrschwer] | /pirates | Admin | Piraten im Weltall: aus, neutral (greifen nur zurück an) oder wie schwer sie zu besiegen sind |
+| /sonnensturm [aus\|einfach\|mittel\|schwer\|jetzt] | /solarstorm | Admin | Sonnenstürme: aus oder wie oft und wie stark sie kommen; jetzt löst sofort einen mit Vorwarnung aus |
+| /begegnung [piraten\|händler\|konvoi\|überfall] | /encounter | Admin | Lässt Piraten, einen Händler, einen Konvoi (Frachter mit Begleitschutz) oder einen Überfall auf einen Konvoi in deiner Nähe auftauchen (nur im Weltall) |
+| /wracks [an\|aus\|jetzt\|namen\|liste\|sperren &lt;Nr&gt;\|entsperren &lt;Nr&gt;] | /wrecks | Admin | Verschollene Schiffe aus dem Steam-Workshop: an/aus, jetzt eins auftauchen lassen, Erbauer verbergen, Baupläne zeigen oder sperren |
+| /asteroiden [an\|aus\|jetzt] | /asteroids | Admin | Treibende Brocken in den Asteroidengürteln: an/aus, ohne Wort die Dichte hier; jetzt lässt ein dichtes Feld um dein Schiff auftauchen |
+| /meteorit [Meter] | /meteorite | Admin | Lässt einen Meteoriten einschlagen: mit Zahl so viele Meter voraus, wohin du schaust, sonst irgendwo in 1–3 km; erst Feuerkugel, dann Krater mit Meteoritgestein |
+| /meteoriten [an\|aus] | /meteorites | Admin | Ob ab und zu Meteoriten bei Spielern einschlagen (etwa alle halbe Stunde einer) |
+| /spielregel &lt;pvp\|keepInventory&gt; [true\|false] | /gamerule | Admin | pvp, keepInventory (Inventar beim Tod behalten) |
+| /passwortlöschen &lt;Spieler&gt; | /passwortloeschen, /resetpassword | Admin | Passwort eines Namens löschen (wer ihn als Nächstes benutzt, legt ein neues fest) |
+| /freigeben &lt;Spieler&gt; | /unlock | Admin | Namen mit Spielstand oder Rang, aber ohne Passwort für 30 Minuten freigeben: Wer ihn dann benutzt, legt das Passwort fest |
+| /speichern | /save, /save-all | Admin | Speichert die Welt |
+| /schiff [Bauplan] | /ship | Admin | Stellt ein fertiges Schiff vor dich (ohne Namen: alle Baupläne) |
+| /schaden [Punkte] [Radius] | /damage | Admin | Zum Ausprobieren: Explosion an dem Schiff, auf das du schaust (Standard: 300 Punkte, 1,5 m) – Risse, Lecks, Löcher |

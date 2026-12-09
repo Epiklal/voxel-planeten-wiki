@@ -82,12 +82,6 @@ bloecke/werkbank.md	Werkbank	Block
 bloecke/beton.md	Beton	Block
 bloecke/steinziegel.md	Steinziegel	Block
 bloecke/fliessendes_wasser.md	Fließendes Wasser	Block
-bloecke/fliessendes_wasser_2.md	Fließendes Wasser	Block
-bloecke/fliessendes_wasser_3.md	Fließendes Wasser	Block
-bloecke/fliessendes_wasser_4.md	Fließendes Wasser	Block
-bloecke/fliessendes_wasser_5.md	Fließendes Wasser	Block
-bloecke/fliessendes_wasser_6.md	Fließendes Wasser	Block
-bloecke/fliessendes_wasser_7.md	Fließendes Wasser	Block
 bloecke/bauwerk.md	Bauwerk	Block
 bloecke/kohlevorkommen.md	Kohlevorkommen	Block
 bloecke/eisenvorkommen.md	Eisenvorkommen	Block
@@ -112,23 +106,8 @@ bloecke/titanblock.md	Titanblock	Block
 bloecke/aluminiumblock.md	Aluminiumblock	Block
 bloecke/schiffskern.md	Schiffskern	Block
 bloecke/cockpit.md	Cockpit	Block
-bloecke/cockpit_2.md	Cockpit	Block
-bloecke/cockpit_3.md	Cockpit	Block
-bloecke/cockpit_4.md	Cockpit	Block
-bloecke/cockpit_5.md	Cockpit	Block
-bloecke/cockpit_6.md	Cockpit	Block
 bloecke/raketentriebwerk.md	Raketentriebwerk	Block
-bloecke/raketentriebwerk_2.md	Raketentriebwerk	Block
-bloecke/raketentriebwerk_3.md	Raketentriebwerk	Block
-bloecke/raketentriebwerk_4.md	Raketentriebwerk	Block
-bloecke/raketentriebwerk_5.md	Raketentriebwerk	Block
-bloecke/raketentriebwerk_6.md	Raketentriebwerk	Block
 bloecke/ionentriebwerk.md	Ionentriebwerk	Block
-bloecke/ionentriebwerk_2.md	Ionentriebwerk	Block
-bloecke/ionentriebwerk_3.md	Ionentriebwerk	Block
-bloecke/ionentriebwerk_4.md	Ionentriebwerk	Block
-bloecke/ionentriebwerk_5.md	Ionentriebwerk	Block
-bloecke/ionentriebwerk_6.md	Ionentriebwerk	Block
 bloecke/kreisel.md	Kreisel	Block
 bloecke/leichter_rumpf.md	Leichter Rumpf	Block
 bloecke/schwerer_rumpf.md	Schwerer Rumpf	Block
@@ -142,11 +121,6 @@ bloecke/methaneis.md	Methaneis	Block
 bloecke/fusionsreaktor.md	Fusionsreaktor	Block
 bloecke/plasmaroehre.md	Plasmaröhre	Block
 bloecke/plasmatriebwerk.md	Plasmatriebwerk	Block
-bloecke/plasmatriebwerk_2.md	Plasmatriebwerk	Block
-bloecke/plasmatriebwerk_3.md	Plasmatriebwerk	Block
-bloecke/plasmatriebwerk_4.md	Plasmatriebwerk	Block
-bloecke/plasmatriebwerk_5.md	Plasmatriebwerk	Block
-bloecke/plasmatriebwerk_6.md	Plasmatriebwerk	Block
 bloecke/schwerkraftkern.md	Schwerkraftkern	Block
 bloecke/warpantrieb.md	Warpantrieb	Block
 bloecke/glas.md	Glas	Block
@@ -170,11 +144,6 @@ bloecke/rad.md	Rad	Block
 bloecke/motor.md	Motor	Block
 bloecke/elektromotor.md	Elektromotor	Block
 bloecke/schiffsschraube.md	Schiffsschraube	Block
-bloecke/schiffsschraube_2.md	Schiffsschraube	Block
-bloecke/schiffsschraube_3.md	Schiffsschraube	Block
-bloecke/schiffsschraube_4.md	Schiffsschraube	Block
-bloecke/schiffsschraube_5.md	Schiffsschraube	Block
-bloecke/schiffsschraube_6.md	Schiffsschraube	Block
 bloecke/ruder.md	Ruder	Block
 bloecke/bleiglanz.md	Bleiglanz	Block
 bloecke/zinkblende.md	Zinkblende	Block
@@ -205,23 +174,8 @@ bloecke/venus_metallfrost.md	Venus-Metallfrost	Block
 bloecke/wolken_goldgelb.md	Wolken (goldgelb)	Block
 bloecke/flusswasser.md	Flusswasser	Block
 bloecke/sitz.md	Sitz	Block
-bloecke/sitz_2.md	Sitz	Block
-bloecke/sitz_3.md	Sitz	Block
-bloecke/sitz_4.md	Sitz	Block
-bloecke/sitz_5.md	Sitz	Block
-bloecke/sitz_6.md	Sitz	Block
 bloecke/schiffskanone.md	Schiffskanone	Block
-bloecke/schiffskanone_2.md	Schiffskanone	Block
-bloecke/schiffskanone_3.md	Schiffskanone	Block
-bloecke/schiffskanone_4.md	Schiffskanone	Block
-bloecke/schiffskanone_5.md	Schiffskanone	Block
-bloecke/schiffskanone_6.md	Schiffskanone	Block
 bloecke/raketenwerfer.md	Raketenwerfer	Block
-bloecke/raketenwerfer_2.md	Raketenwerfer	Block
-bloecke/raketenwerfer_3.md	Raketenwerfer	Block
-bloecke/raketenwerfer_4.md	Raketenwerfer	Block
-bloecke/raketenwerfer_5.md	Raketenwerfer	Block
-bloecke/raketenwerfer_6.md	Raketenwerfer	Block
 bloecke/schildgenerator.md	Schildgenerator	Block
 bloecke/landeplattform.md	Landeplattform	Block
 bloecke/geldautomat.md	Geldautomat	Block
@@ -229,31 +183,11 @@ bloecke/handelsterminal.md	Handelsterminal	Block
 bloecke/frachthafen.md	Frachthafen	Block
 bloecke/lift.md	Lift	Block
 bloecke/wasserstofftriebwerk.md	Wasserstofftriebwerk	Block
-bloecke/wasserstofftriebwerk_2.md	Wasserstofftriebwerk	Block
-bloecke/wasserstofftriebwerk_3.md	Wasserstofftriebwerk	Block
-bloecke/wasserstofftriebwerk_4.md	Wasserstofftriebwerk	Block
-bloecke/wasserstofftriebwerk_5.md	Wasserstofftriebwerk	Block
-bloecke/wasserstofftriebwerk_6.md	Wasserstofftriebwerk	Block
 bloecke/intergalaktischer_antrieb.md	Intergalaktischer Antrieb	Block
 bloecke/fahnenmast.md	Fahnenmast	Block
-bloecke/fahnenmast_2.md	Fahnenmast	Block
-bloecke/fahnenmast_3.md	Fahnenmast	Block
-bloecke/fahnenmast_4.md	Fahnenmast	Block
 bloecke/wandbanner.md	Wandbanner	Block
-bloecke/wandbanner_2.md	Wandbanner	Block
-bloecke/wandbanner_3.md	Wandbanner	Block
-bloecke/wandbanner_4.md	Wandbanner	Block
 bloecke/flaggenlack.md	Flaggenlack	Block
-bloecke/flaggenlack_2.md	Flaggenlack	Block
-bloecke/flaggenlack_3.md	Flaggenlack	Block
-bloecke/flaggenlack_4.md	Flaggenlack	Block
 bloecke/kryobox.md	Kryobox	Block
-bloecke/fahnenmast_5.md	Fahnenmast	Block
-bloecke/fahnenmast_6.md	Fahnenmast	Block
-bloecke/flaggenlack_5.md	Flaggenlack	Block
-bloecke/flaggenlack_6.md	Flaggenlack	Block
-bloecke/flaggenlack_7.md	Flaggenlack	Block
-bloecke/flaggenlack_8.md	Flaggenlack	Block
 bloecke/dyson_kollektor.md	Dyson-Kollektor	Block
 bloecke/schiffsflutlicht.md	Schiffsflutlicht	Block
 bloecke/glockenblume.md	Glockenblume	Block
@@ -262,9 +196,7 @@ bloecke/distel.md	Distel	Block
 bloecke/heidekraut.md	Heidekraut	Block
 bloecke/wollgras.md	Wollgras	Block
 bloecke/rohrkolben.md	Rohrkolben	Block
-bloecke/rohrkolben_2.md	Rohrkolben	Block
 bloecke/lupine.md	Lupine	Block
-bloecke/lupine_2.md	Lupine	Block
 bloecke/rotes_herbstlaub.md	Rotes Herbstlaub	Block
 bloecke/oranges_herbstlaub.md	Oranges Herbstlaub	Block
 bloecke/gelbes_herbstlaub.md	Gelbes Herbstlaub	Block
@@ -272,42 +204,9 @@ bloecke/hitzeschild.md	Hitzeschild	Block
 bloecke/landefuss.md	Landefuß	Block
 bloecke/andockklammer.md	Andockklammer	Block
 bloecke/drehkranz.md	Drehkranz	Block
-bloecke/drehkranz_2.md	Drehkranz	Block
-bloecke/drehkranz_3.md	Drehkranz	Block
-bloecke/drehkranz_4.md	Drehkranz	Block
-bloecke/drehkranz_5.md	Drehkranz	Block
-bloecke/drehkranz_6.md	Drehkranz	Block
 bloecke/steuerpult.md	Steuerpult	Block
 bloecke/hubzylinder.md	Hubzylinder	Block
-bloecke/hubzylinder_2.md	Hubzylinder	Block
-bloecke/hubzylinder_3.md	Hubzylinder	Block
-bloecke/hubzylinder_4.md	Hubzylinder	Block
-bloecke/hubzylinder_5.md	Hubzylinder	Block
-bloecke/hubzylinder_6.md	Hubzylinder	Block
 bloecke/scharnier.md	Scharnier	Block
-bloecke/scharnier_2.md	Scharnier	Block
-bloecke/scharnier_3.md	Scharnier	Block
-bloecke/scharnier_4.md	Scharnier	Block
-bloecke/scharnier_5.md	Scharnier	Block
-bloecke/scharnier_6.md	Scharnier	Block
-bloecke/scharnier_7.md	Scharnier	Block
-bloecke/scharnier_8.md	Scharnier	Block
-bloecke/scharnier_9.md	Scharnier	Block
-bloecke/scharnier_10.md	Scharnier	Block
-bloecke/scharnier_11.md	Scharnier	Block
-bloecke/scharnier_12.md	Scharnier	Block
-bloecke/scharnier_13.md	Scharnier	Block
-bloecke/scharnier_14.md	Scharnier	Block
-bloecke/scharnier_15.md	Scharnier	Block
-bloecke/scharnier_16.md	Scharnier	Block
-bloecke/scharnier_17.md	Scharnier	Block
-bloecke/scharnier_18.md	Scharnier	Block
-bloecke/scharnier_19.md	Scharnier	Block
-bloecke/scharnier_20.md	Scharnier	Block
-bloecke/scharnier_21.md	Scharnier	Block
-bloecke/scharnier_22.md	Scharnier	Block
-bloecke/scharnier_23.md	Scharnier	Block
-bloecke/scharnier_24.md	Scharnier	Block
 bloecke/eichenast.md	Eichenast	Block
 bloecke/eichenzweig.md	Eichenzweig	Block
 bloecke/birkenast.md	Birkenast	Block
@@ -328,9 +227,7 @@ bloecke/gummidichtung.md	Gummidichtung	Block
 bloecke/federbein.md	Federbein	Block
 bloecke/datenkabel.md	Datenkabel	Block
 bloecke/schalter.md	Schalter	Block
-bloecke/schalter_2.md	Schalter	Block
 bloecke/taster.md	Taster	Block
-bloecke/taster_2.md	Taster	Block
 bloecke/ablaufsteuerung.md	Ablaufsteuerung	Block
 bloecke/platinenwerkbank.md	Platinenwerkbank	Block
 bloecke/fremdkristall.md	Fremdkristall	Block
