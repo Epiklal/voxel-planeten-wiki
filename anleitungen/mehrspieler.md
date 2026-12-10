@@ -66,7 +66,9 @@ In der Server-Konsole gehen alle Chat-Befehle (ohne `/`, die Konsole darf alles)
 
 ## Server-ISO (eigener Rechner als Server)
 
-Auf einen USB-Stick schreiben (`dd`, Ventoy, Rufus, balenaEtcher), alten PC davon starten, „ExoGrid-Server installieren“ wählen. Gefragt wird nur nach der Festplatte (**wird komplett gelöscht**) und einem Passwort für den Benutzer `exogrid`; die Installation braucht Internet. Danach läuft der Server als Dienst: Neustart nach Absturz, Updates auf freigegebene Versionen, Sicherung jede Nacht um 4:30 (die letzten 14), Sicherheitsupdates von Debian, SSH. Der Bildschirm zeigt die Adresse; nach dem Anmelden erklärt `exogrid hilfe` alles (`exogrid status`, `spieler`, `sag`, `admin`, `sichern`, `neustart` …).
+Auf einen USB-Stick schreiben (`dd`, Ventoy, Rufus, balenaEtcher), alten PC davon starten, „ExoGrid-Server installieren“ wählen. Gefragt wird nur nach der Festplatte (**wird komplett gelöscht**) und einem Passwort für den Benutzer `exogrid`; die Installation braucht Internet. Danach läuft der Server-Verwalter als Dienst: **Dashboard im Browser** unter `http://<Adresse>:25610` (Konsole, Spieler, Welten, Sicherungen, Updates), Neustart nach Absturz, stündliche Sicherung, Updates auf freigegebene Versionen (Spieler bekommen 60 s vorher Bescheid), Sicherheitsupdates von Debian, SSH. Der Bildschirm zeigt die Adressen; das Dashboard-Passwort verrät `exogrid passwort` nach dem Anmelden (`exogrid hilfe` zeigt den Rest).
+
+Der Verwalter kann das Auto-Update auch sonst: im Dashboard unter Einstellungen „Freigegebene Updates selbst einspielen“ oder `--auto-update an`; die Kachel „Updates“ prüft und aktualisiert auf Knopfdruck.
 
 ## Serververbund (mehrere Server, nie alle aus)
 
