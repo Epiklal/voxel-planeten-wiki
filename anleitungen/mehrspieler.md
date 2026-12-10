@@ -62,6 +62,12 @@ Ports: TCP 25600 (Spiel), UDP 25601 (Spielsuche). Übers Internet: Am Router TCP
 
 In der Server-Konsole gehen alle Chat-Befehle (ohne `/`, die Konsole darf alles), dazu `stop` (speichern und beenden); Strg+C speichert auch. Zum Beispiel: `liste`, `speichern`, `zeit 100` (Zeitraffer ×100; `zeit 0` hält an, `zeit 0,5` halb so schnell), `zeit jetzt` (echte Zeit), `zeit vor 24` (Stunden), `setzerang Kim moderator`, `kick Max Spam`, `ban Max`. Wie früher geht auch `admin Kim`, `admin weg Kim` und `admins`; eine alte `admins.txt` wird übernommen. Mitspieler finden den Server im Mehrspieler-Menü (`--name` legt fest, wie er dort heißt).
 
+**Eigene Welt als Server, ohne selbst zu spielen** (auch in der Android-App): Einzelspieler → Welt wählen → „Als Server starten“. Das Fenster zeigt Adresse, Spielerzahl und Log und nimmt Befehle an (`list`, `admin <Name>` …); „Server stoppen“ speichert. Auf dem Handy bleibt der Bildschirm an – am besten ans Ladekabel.
+
+## Server-ISO (eigener Rechner als Server)
+
+Auf einen USB-Stick schreiben (`dd`, Ventoy, Rufus, balenaEtcher), alten PC davon starten, „ExoGrid-Server installieren“ wählen. Gefragt wird nur nach der Festplatte (**wird komplett gelöscht**) und einem Passwort für den Benutzer `exogrid`; die Installation braucht Internet. Danach läuft der Server als Dienst: Neustart nach Absturz, Updates auf freigegebene Versionen, Sicherung jede Nacht um 4:30 (die letzten 14), Sicherheitsupdates von Debian, SSH. Der Bildschirm zeigt die Adresse; nach dem Anmelden erklärt `exogrid hilfe` alles (`exogrid status`, `spieler`, `sag`, `admin`, `sichern`, `neustart` …).
+
 ## Serververbund (mehrere Server, nie alle aus)
 
 Mehrere dedizierte Server können sich eine Welt teilen. Einer ist **Hauptserver** und spielt die Welt, die anderen sind **Partner**: Sie halten einen Spiegel des Weltordners (nach jedem Speichern abgeglichen, nur geänderte Dateien) und spielen selbst nichts. Der Hauptserver bestimmt, welcher Partner sein **Stellvertreter** ist.
