@@ -37,6 +37,7 @@ Jeder Spieler hat einen **Rang**: Spieler, Unterstützer, Moderator oder Admin. 
 | /spielregel pvp\|keepInventory [true\|false]       | Admin        | Englisch: /gamerule                                                                |
 | /schwierigkeit Stufe, /beimtod Regel               | Admin        | Schwierigkeit bzw. was beim Tod passiert                                           |
 | /sonnensturm [aus\|einfach\|mittel\|schwer\|jetzt] | Admin        | Sonnenstürme einstellen oder sofort einen auslösen                                 |
+| /startort [wahl\|erde\|erdaehnlich\|mond\|schwer] | Admin        | Wo neue Spieler anfangen (wahl: jeder sucht es sich beim ersten Betreten aus)       |
 | /wracks [an\|aus\|jetzt\|namen\|piraten\|liste\|sperren Nr\|entsperren Nr] | Admin | Verschollene Schiffe aus dem Steam-Workshop: an/aus, gleich eins vor dir, Erbauer verbergen, Piraten in Workshop-Schiffen an/aus, Baupläne zeigen oder sperren |
 | /pvp [an\|aus]                                     | Admin        | Ob sich Spieler gegenseitig verletzen können                                       |
 | /schutz [steam\|zeit\|bremse\|freigabe\|notmodus\|erlauben\|code …] | Admin | Schutz gegen Bot-Konten: Steam-Pflicht, Schutzzeit neuer Spieler, Bremse für neue Namen, Freigabeliste und Einladungscodes (siehe Speichern und Mehrspieler) |
@@ -92,6 +93,7 @@ Die vollständige Liste, wie das Spiel sie kennt (`/hilfe Befehl` zeigt dasselbe
 | /pvp [an\|aus] |  | Admin | Ob sich Spieler gegenseitig verletzen können (in einer PvP-Welt sehen Admins nur im Kreativmodus, wo alle sind) |
 | /piraten [aus\|neutral\|einfach\|mittel\|schwer\|sehrschwer] | /pirates | Admin | Piraten im Weltall: aus, neutral (greifen nur zurück an) oder wie schwer sie zu besiegen sind |
 | /sonnensturm [aus\|einfach\|mittel\|schwer\|jetzt] | /solarstorm | Admin | Sonnenstürme: aus oder wie oft und wie stark sie kommen; jetzt löst sofort einen mit Vorwarnung aus |
+| /startort [wahl\|erde\|erdaehnlich\|mond\|schwer] | /startworld | Admin | Wo neue Spieler anfangen: wahl (jeder sucht es sich beim ersten Betreten aus), die Erde oder ein fremder Planet/Mond der Welt |
 | /begegnung [piraten\|händler\|konvoi\|überfall] | /encounter | Admin | Lässt Piraten, einen Händler, einen Konvoi (Frachter mit Begleitschutz) oder einen Überfall auf einen Konvoi in deiner Nähe auftauchen (nur im Weltall) |
 | /wracks [an\|aus\|jetzt\|namen\|liste\|sperren &lt;Nr&gt;\|entsperren &lt;Nr&gt;] | /wrecks | Admin | Verschollene Schiffe aus dem Steam-Workshop: an/aus, jetzt eins auftauchen lassen, Erbauer verbergen, Baupläne zeigen oder sperren |
 | /asteroiden [an\|aus\|jetzt] | /asteroids | Admin | Treibende Brocken in den Asteroidengürteln: an/aus, ohne Wort die Dichte hier; jetzt lässt ein dichtes Feld um dein Schiff auftauchen |
