@@ -33,6 +33,15 @@ Jeder Name kann nur einmal gleichzeitig spielen (Name im Mehrspieler-Menü).
 - Die eigene Welt (Einzelspieler und der Gastgeber selbst) braucht kein Passwort.
 - Der Server speichert keine Passwörter, nur einen öffentlichen Schlüssel je Name (`passwoerter.txt` im Weltordner). Das Passwort verlässt nie deinen Rechner.
 
+**Schutz gegen Bot-Konten**: Damit niemand mit vielen schnell angelegten Namen einen Server überrennt, gibt es vier Schalter, jeden einzeln an und aus (`/schutz`, gespeichert in `zugang.txt` im Weltordner). Sie gelten nur für **neue** Namen von draußen: bekannte Spieler, das Heimnetz und mit `/freigeben` freigegebene Namen merken nichts davon.
+
+- **Steam-Pflicht** (`/schutz steam an|aus`, Standard aus): neue Namen nur mit Steam-Konto – jedes Konto kostet ein gekauftes Spiel. Braucht die Steam-Prüfstelle (siehe oben).
+- **Schutzzeit** (`/schutz zeit <Minuten>|an|aus`, Standard 60 Minuten): In ihrer ersten Spielzeit können neue Spieler nichts Fremdes kaputt machen – keine Blöcke abbauen, die andere gebaut haben, keine fremden Bauwerke öffnen oder abbauen, keine fremden Schiffe kapern oder umbauen, niemanden verletzen, kein TNT setzen. Gelände und alles Selbstgebaute geht ganz normal. `/schutz neulinge` zeigt, wer noch drin ist, `/schutz fertig <Name>` beendet sie früher.
+- **Bremse** (`/schutz bremse <Anzahl>|an|aus`, Standard 20): höchstens so viele neue Namen je Stunde auf dem ganzen Server (zusätzlich zu 5 je Adresse). Kommen mehr, nimmt der Server 30 Minuten lang keine neuen Namen an (Notmodus, Admins im Spiel bekommen eine Meldung); `/schutz notmodus an|aus` schaltet ihn von Hand.
+- **Freigabe** (`/schutz freigabe an|aus`, Standard aus): neue Namen nur von der Freigabeliste (`/schutz erlauben <Name>`, `entfernen`, `liste`) oder mit Einladungscode. `/schutz code [Anzahl] [Tage]` erzeugt einen (Standard: einmal, 7 Tage), `/schutz codes` zeigt sie. Der Eingeladene tippt den Code beim ersten Beitreten ins Feld „Code“ im Mehrspieler-Menü. Freigegebene und Eingeladene kommen auch an Steam-Pflicht und Bremse vorbei.
+
+`/schutz` allein zeigt, was gerade an ist.
+
 **Klappt es nicht?**
 
 | Meldung / Problem                                                | Ursache und Abhilfe                                                                                                                                                                                                                                                                                                                                                                                                                                               |

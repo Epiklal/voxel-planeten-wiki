@@ -39,6 +39,7 @@ Jeder Spieler hat einen **Rang**: Spieler, Unterstützer, Moderator oder Admin. 
 | /sonnensturm [aus\|einfach\|mittel\|schwer\|jetzt] | Admin        | Sonnenstürme einstellen oder sofort einen auslösen                                 |
 | /wracks [an\|aus\|jetzt\|namen\|piraten\|liste\|sperren Nr\|entsperren Nr] | Admin | Verschollene Schiffe aus dem Steam-Workshop: an/aus, gleich eins vor dir, Erbauer verbergen, Piraten in Workshop-Schiffen an/aus, Baupläne zeigen oder sperren |
 | /pvp [an\|aus]                                     | Admin        | Ob sich Spieler gegenseitig verletzen können                                       |
+| /schutz [steam\|zeit\|bremse\|freigabe\|notmodus\|erlauben\|code …] | Admin | Schutz gegen Bot-Konten: Steam-Pflicht, Schutzzeit neuer Spieler, Bremse für neue Namen, Freigabeliste und Einladungscodes (siehe Speichern und Mehrspieler) |
 | /speichern                                         | Admin        | Welt speichern                                                                     |
 | /absturztest panik\|faden\|abbruch\|speicher\|stapel\|haenger | alle | Absichtlicher Absturz ohne Speichern zum Ausprobieren des Fensters Bug Report: Panik, Hintergrundfaden stirbt, hartes Abbrechen, Speicherzugriffsfehler, Stapelüberlauf, Hänger (dann per Task-Manager beenden) |
 
@@ -99,6 +100,7 @@ Die vollständige Liste, wie das Spiel sie kennt (`/hilfe Befehl` zeigt dasselbe
 | /spielregel &lt;pvp\|keepInventory&gt; [true\|false] | /gamerule | Admin | pvp, keepInventory (Inventar beim Tod behalten) |
 | /passwortlöschen &lt;Spieler&gt; | /passwortloeschen, /resetpassword | Admin | Passwort eines Namens löschen (wer ihn als Nächstes benutzt, legt ein neues fest) |
 | /freigeben &lt;Spieler&gt; | /unlock | Admin | Namen mit Spielstand oder Rang, aber ohne Passwort für 30 Minuten freigeben: Wer ihn dann benutzt, legt das Passwort fest |
+| /schutz [steam\|zeit\|bremse\|freigabe\|notmodus\|erlauben\|entfernen\|liste\|code\|codes\|codelöschen\|neulinge\|fertig] | /protection | Admin | Zugangsschutz gegen Massen-Konten: Steam-Pflicht, Schutzzeit neuer Spieler, Bremse für neue Namen (Notmodus), Freigabeliste und Einladungscodes – jedes einzeln an/aus; ohne Wort: Übersicht |
 | /speichern | /save, /save-all | Admin | Speichert die Welt |
 | /schiff [Bauplan] | /ship | Admin | Stellt ein fertiges Schiff vor dich (ohne Namen: alle Baupläne) |
 | /schaden [Punkte] [Radius] | /damage | Admin | Zum Ausprobieren: Explosion an dem Schiff, auf das du schaust (Standard: 300 Punkte, 1,5 m) – Risse, Lecks, Löcher |
