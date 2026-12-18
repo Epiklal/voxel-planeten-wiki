@@ -2,7 +2,7 @@
 
 ![Borax](../bilder/bloecke/borax.png)
 
-Kristallisiert in Wüstenseen. Glasur, Waschmittel – und Zutat für Spielschleim.
+Kristallisiert in Wüstenseen. Steckt in Glasur, Waschmittel und Spielschleim.
 
 | Eigenschaft | Wert |
 |---|---|

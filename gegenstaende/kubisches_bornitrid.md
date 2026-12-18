@@ -2,7 +2,7 @@
 
 ![Kubisches Bornitrid](../bilder/gegenstaende/kubisches_bornitrid.png)
 
-Nach Diamant das härteste Material – und anders als Diamant hält es Stahl und Hitze aus. Das härteste Werkzeug, das es gibt.
+Nach Diamant das härteste Material. Anders als Diamant hält es Stahl und Hitze aus. Das härteste Werkzeug, das es gibt.
 
 | Eigenschaft | Wert |
 |---|---|

@@ -1,6 +1,6 @@
 # Iapetus
 
-Eine Seite schwarz wie Kohle, die andere weiß wie Schnee – und um den Äquator ein 20 km hoher Gebirgswall.
+Eine Seite schwarz wie Kohle, die andere weiß wie Schnee. Um den Äquator läuft ein 20 km hoher Gebirgswall.
 
 | Eigenschaft | Wert |
 |---|---|

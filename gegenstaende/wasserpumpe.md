@@ -2,7 +2,7 @@
 
 ![Wasserpumpe](../bilder/gegenstaende/wasserpumpe.png)
 
-Die archimedische Schraube hebt seit über 2 000 Jahren Wasser – und arbeitet heute noch in Kläranlagen.
+Die archimedische Schraube hebt seit über 2 000 Jahren Wasser. In Kläranlagen arbeitet sie heute noch.
 
 ## Herstellen
 

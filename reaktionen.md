@@ -12,7 +12,7 @@ Die Alkalimetalle reagieren wie in echt – je weiter unten im Periodensystem, d
 | ![](bilder/elemente/natrium.png) [Natrium](elemente/natrium.md) | Feuerkugel | 2 Na + 2 H2O → 2 NaOH + H2: Natrium schmilzt zur Kugel, saust über das Wasser – dann entzündet sich der Wasserstoff mit gelber Flamme. |
 | ![](bilder/elemente/kalium.png) [Kalium](elemente/kalium.md) | Feuerkugel | 2 K + 2 H2O → 2 KOH + H2: Kalium wird so heiß, dass der Wasserstoff sofort mit lila Flamme brennt. |
 | ![](bilder/elemente/calcium.png) [Calcium](elemente/calcium.md) | sprudelt | Ca + 2 H2O → Ca(OH)2 + H2: Calcium sinkt und sprudelt kräftig, das Wasser wird trüb (Kalkmilch). |
-| ![](bilder/elemente/rubidium.png) [Rubidium](elemente/rubidium.md) | explodiert | 2 Rb + 2 H2O → 2 RbOH + H2: Rubidium ist schwerer als Wasser, sinkt – und explodiert. |
+| ![](bilder/elemente/rubidium.png) [Rubidium](elemente/rubidium.md) | explodiert | 2 Rb + 2 H2O → 2 RbOH + H2: Rubidium ist schwerer als Wasser, sinkt ab und explodiert. |
 | ![](bilder/elemente/strontium.png) [Strontium](elemente/strontium.md) | sprudelt | Sr + 2 H2O → Sr(OH)2 + H2: Strontium sprudelt heftig – im Feuerwerk färbt es rot. |
 | ![](bilder/elemente/caesium.png) [Caesium](elemente/caesium.md) | explodiert | 2 Cs + 2 H2O → 2 CsOH + H2: Caesium explodiert schon beim Berühren, heftiger als alle anderen Metalle, die man je in der Hand hatte. |
 | ![](bilder/elemente/barium.png) [Barium](elemente/barium.md) | sprudelt | Ba + 2 H2O → Ba(OH)2 + H2: Barium sprudelt sehr heftig – im Feuerwerk färbt es grün. |

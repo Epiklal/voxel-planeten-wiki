@@ -1,6 +1,6 @@
 # Dinkinesh
 
-Nur 700 m groß – und doch mit einem Mond, der selbst aus zwei Teilen besteht. Entdeckt von der Sonde Lucy 2023. Der Name bedeutet auf Amharisch "du bist wunderbar".
+Nur 700 m groß, hat aber einen Mond, der selbst aus zwei Teilen besteht. Entdeckt von der Sonde Lucy 2023. Der Name bedeutet auf Amharisch "du bist wunderbar".
 
 | Eigenschaft | Wert |
 |---|---|

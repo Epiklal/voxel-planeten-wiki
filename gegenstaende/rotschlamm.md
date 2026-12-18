@@ -2,7 +2,7 @@
 
 ![Rotschlamm](../bilder/gegenstaende/rotschlamm.png)
 
-Abfall der Aluminiumherstellung – und doch voller Scandium und Gallium.
+Abfall der Aluminiumherstellung, trotzdem voller Scandium und Gallium.
 
 ## Herstellen
 

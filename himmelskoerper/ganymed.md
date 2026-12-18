@@ -1,6 +1,6 @@
 # Ganymed
 
-Der größte Mond des Sonnensystems – größer als der Planet Merkur – und der einzige mit eigenem Magnetfeld.
+Der größte Mond des Sonnensystems, größer als der Planet Merkur, und der einzige mit eigenem Magnetfeld.
 
 | Eigenschaft | Wert |
 |---|---|

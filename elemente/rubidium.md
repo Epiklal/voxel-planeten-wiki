@@ -19,7 +19,7 @@ Schmilzt bei 39 °C und entzündet sich an der Luft. Rubidium-Atomuhren fliegen 
 
 ## Im Wasser
 
-2 Rb + 2 H2O → 2 RbOH + H2: Rubidium ist schwerer als Wasser, sinkt – und explodiert.
+2 Rb + 2 H2O → 2 RbOH + H2: Rubidium ist schwerer als Wasser, sinkt ab und explodiert.
 
 ## Herstellen
 

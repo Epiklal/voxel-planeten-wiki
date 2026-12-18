@@ -1,6 +1,6 @@
 # Amalthea
 
-Der röteste Körper des Sonnensystems – und so locker, dass er wohl ein Haufen Geröll ist.
+Der röteste Körper des Sonnensystems. So locker, dass er wohl ein Haufen Geröll ist.
 
 | Eigenschaft | Wert |
 |---|---|

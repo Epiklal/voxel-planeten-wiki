@@ -2,7 +2,7 @@
 
 ![Rohr](../bilder/gegenstaende/rohr.png)
 
-Römische Wasserleitungen fielen oft nur 20–30 cm je Kilometer – und das Wasser floss trotzdem bis in die Stadt.
+Römische Wasserleitungen fielen oft nur 20–30 cm je Kilometer, und das Wasser floss trotzdem bis in die Stadt.
 
 ## Herstellen
 

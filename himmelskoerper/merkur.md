@@ -1,6 +1,6 @@
 # Merkur
 
-Ein Tag (Sonnenaufgang bis Sonnenaufgang) dauert dort zwei Merkurjahre. Mittags 430 °C, nachts −180 °C – und an den Polen gibt es trotzdem Eis.
+Ein Tag (Sonnenaufgang bis Sonnenaufgang) dauert dort zwei Merkurjahre. Mittags 430 °C, nachts −180 °C. An den Polen gibt es trotzdem Eis.
 
 | Eigenschaft | Wert |
 |---|---|

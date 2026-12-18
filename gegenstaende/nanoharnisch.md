@@ -2,7 +2,7 @@
 
 ![Nanoharnisch](../bilder/gegenstaende/nanoharnisch.png)
 
-Kohlefaser mit Nanoröhren vom Mars: leichter als Aluminium, fester als Stahl – und mit Strom gepanzert.
+Kohlefaser mit Nanoröhren vom Mars: leichter als Aluminium, fester als Stahl, mit Strom gepanzert.
 
 Rüstung für **Brust**. Anlegen im Inventar auf dem passenden Rüstungsplatz oder mit Shift-Klick.
 

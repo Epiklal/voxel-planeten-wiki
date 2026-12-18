@@ -2,7 +2,7 @@
 
 ![Gusseisen](../bilder/legierungen/gusseisen.png)
 
-Spröde, aber leicht zu gießen: Pfannen, Kanaldeckel – und die erste eiserne Brücke der Welt (England, 1779).
+Spröde, aber leicht zu gießen: Pfannen, Kanaldeckel und die erste eiserne Brücke der Welt (England, 1779).
 
 | Eigenschaft | Wert |
 |---|---|

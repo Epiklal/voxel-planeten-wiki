@@ -2,7 +2,7 @@
 
 ![Lutetium](../bilder/elemente/lutetium.png)
 
-Das letzte der Lanthanoide, eines der teuersten Metalle – und ein Mittel gegen Krebs.
+Das letzte der Lanthanoide, eines der teuersten Metalle und ein Mittel gegen Krebs.
 
 | Eigenschaft | Wert |
 |---|---|

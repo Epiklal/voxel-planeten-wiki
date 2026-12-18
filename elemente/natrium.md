@@ -2,7 +2,7 @@
 
 ![Natrium](../bilder/elemente/natrium.png)
 
-So weich, dass man es mit dem Messer schneidet – und in Wasser explodiert es. Mit dem giftigen Chlor wird es Kochsalz.
+So weich, dass man es mit dem Messer schneidet. In Wasser explodiert es. Mit dem giftigen Chlor wird es Kochsalz.
 
 | Eigenschaft | Wert |
 |---|---|

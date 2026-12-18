@@ -1,6 +1,6 @@
 # Lovejoy
 
-Flog 2011 durch die Korona der Sonne, nur 140 000 km über ihrer Oberfläche – und überlebte erstaunlicherweise.
+Flog 2011 durch die Korona der Sonne, nur 140 000 km über ihrer Oberfläche, und überlebte.
 
 | Eigenschaft | Wert |
 |---|---|

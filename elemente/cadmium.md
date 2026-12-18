@@ -2,7 +2,7 @@
 
 ![Cadmium](../bilder/elemente/cadmium.png)
 
-Giftig – aber in alten Akkus und leuchtend gelben Malerfarben.
+Giftig, steckt aber in alten Akkus und leuchtend gelben Malerfarben.
 
 | Eigenschaft | Wert |
 |---|---|

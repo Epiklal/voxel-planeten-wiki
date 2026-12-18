@@ -1,6 +1,6 @@
 # Ceres
 
-Der größte Körper im Asteroidengürtel – und doch nur gut ein Prozent so schwer wie unser Mond. Helle Salzflecken im Krater Occator.
+Der größte Körper im Asteroidengürtel, aber nur gut ein Prozent so schwer wie unser Mond. Helle Salzflecken im Krater Occator.
 
 | Eigenschaft | Wert |
 |---|---|

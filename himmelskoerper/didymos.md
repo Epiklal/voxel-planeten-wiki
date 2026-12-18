@@ -1,6 +1,6 @@
 # Didymos
 
-2022 rammte die NASA-Sonde DART seinen Mond Dimorphos – und verkürzte dessen Umlauf um 33 Minuten. Der erste Test, ob man Asteroiden ablenken kann.
+2022 rammte die NASA-Sonde DART seinen Mond Dimorphos und verkürzte dessen Umlauf um 33 Minuten. Der erste Test, ob man Asteroiden ablenken kann.
 
 | Eigenschaft | Wert |
 |---|---|

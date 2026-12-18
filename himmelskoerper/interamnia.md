@@ -1,6 +1,6 @@
 # Interamnia
 
-Einer der größten Asteroiden – und trotzdem kennen ihn kaum Leute. Benannt nach der Heimatstadt seines Entdeckers in Italien.
+Einer der größten Asteroiden, trotzdem kennen ihn kaum Leute. Benannt nach der Heimatstadt seines Entdeckers in Italien.
 
 | Eigenschaft | Wert |
 |---|---|

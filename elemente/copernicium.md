@@ -2,7 +2,7 @@
 
 ![Copernicium](../bilder/elemente/copernicium.png)
 
-Nach Kopernikus. Vermutlich flüssig – und fast ein Edelgas.
+Nach Kopernikus. Vermutlich flüssig und fast ein Edelgas.
 
 | Eigenschaft | Wert |
 |---|---|
