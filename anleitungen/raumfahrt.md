@@ -12,7 +12,7 @@
 
 | Bauplan       | Was es ist                                                                                                     |
 | ------------- | -------------------------------------------------------------------------------------------------------------- |
-| Mondfähre     | 38 t: Deck aus 25 Tanks, 5 Triebwerke nach unten, Steuerdüsen in alle Richtungen, Landebeine                   |
+| Mondfähre     | 40 t: Deck aus 25 Tanks, 10 Wasserstofftriebwerke nach unten und 2 nach hinten, Steuerdüsen, Landebeine        |
 | Plasmakreuzer | 57 t: 2 Fusionsreaktoren mit Warpantrieb, 10 Plasmatriebwerke in alle Richtungen, Plasmaröhren                 |
 | Rakete        | 101 t: senkrecht, 9 Triebwerke, Turm aus 90 Tanks, Steuerdüsen, 10 Kreisel, Cockpit oben, Finnen               |
 | Raumstation   | wie die ISS: 61 m Gittergerüst, 8 Solarflügel (192 Solarzellen), Modul mit Schwerkraftkern und Batterien       |

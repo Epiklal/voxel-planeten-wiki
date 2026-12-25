@@ -73,6 +73,31 @@ Xbox-, PlayStation-, Switch-Pro- und andere Controller gehen ohne Einstellen (ei
 
 Den Mauszeiger des Controllers zeichnet das Spiel selbst; sobald man die echte Maus bewegt, übernimmt wieder sie. Für Text (Chat, Namen) braucht es noch eine Tastatur.
 
+## Joystick und Lenkrad
+
+Raumschiffe und Flugzeuge lassen sich mit Joystick, Schubregler und Ruderpedalen fliegen, Autos und Boote mit Lenkrad und Pedalen fahren. Mehrere USB-Geräte arbeiten zusammen, Tastatur und Maus gehen weiter mit. Zu Fuß steuern sie nichts, ihre Knöpfe gehen aber überall.
+
+Zuordnen: **Einstellungen → Steuerung → Joystick/Rad**. "Joystick einrichten" fragt Rollen, Nicken, Gieren und Schub nacheinander ab, "Lenkrad einrichten" Lenken, Gas, Bremse und den Rückwärtsgang: jeweils die Achse bewegen oder das Pedal durchtreten. Einzelne Achsen ändert ein Klick auf die Zeile, darunter zeigt ein Balken ihre Stellung. Auf der Seite "Knöpfe" bekommt jeder Knopf eine Taste aus der Tastenbelegung, dazu Kanone und Rückwärtsgang.
+
+Ohne Einrichten geht schon:
+
+| Gerät                                  | Belegung                                                                    |
+| -------------------------------------- | --------------------------------------------------------------------------- |
+| Joystick                               | Stick rollt und nickt, Hutschalter schiebt seitwärts und hoch/runter, Knopf 1 Kanone, Knopf 2 Rakete; im Auto und Boot lenkt der Stick |
+| Joystick, Schubregler, Ruderpedale unter Linux | dazu Drehgriff oder Ruderpedale für Gieren und der Hebel für Schub bzw. Gas |
+| Lenkrad                                | Lenken                                                                      |
+| Logitech G25, G27, G29 unter Linux     | dazu Gas und Bremse                                                         |
+
+Hält das Schiff den Horizont, neigt und rollt es sich beim Kippen des Sticks trotzdem; losgelassen richtet es sich wieder auf. Steht der Schubregler beim Einsteigen oder nach dem Autopiloten noch offen, zählt er erst, wenn man ihn bewegt. "Mitte" statt "Hebel" macht aus seiner hinteren Hälfte Rückwärtsschub.
+
+Den Rückwärtsgang schaltet ein kurzer Druck um. Bleibt der Knopf gedrückt wie bei einer H-Schaltung, gilt der Gang, bis man ihn herausnimmt. Im Raumschiff kehrt er den Schub um. Das Auto bremst so stark, wie man das Pedal tritt; Boote fahren damit rückwärts.
+
+Für Sticks gibt es Totzone und "Feiner" (um die Mitte feiner steuern), fürs Lenkrad den "Lenkweg": Bei 50 % sind die Räder nach dem halben Weg ganz eingeschlagen.
+
+Lenkkräfte (Force Feedback) gibt es bisher nur unter Linux. Beim Fahren stellt sich das Lenkrad von selbst gerade, je schneller, desto kräftiger. Bricht das Heck aus, lenkt es gegen. Auf Eis und Sand wird es leichter, in der Luft ganz leicht, im Stand ist es schwergängig. Schlaglöcher und Rempler stoßen, und wo die Räder ganz eingeschlagen sind, kommt ein Anschlag. Boote ziehen sanft zur Mitte. "Lenkkraft" stellt die Stärke ein (am Anfang 50 %, ganz links aus). "Testen" zieht das Lenkrad kurz nach rechts und nach links; dreht es sich falsch herum, stellt das Spiel die Richtung um. In Menüs und beim Aussteigen lässt es los.
+
+Unter Linux erkennt das Spiel nur Geräte mit mindestens einem Knopf und zwei Achsen; einzeln angesteckte Pedale ohne Knöpfe fehlen dort.
+
 ## Touch (Handy, Tablet)
 
 In Menüs ist der Finger die Maus (antippen = klicken, zwei Finger = scrollen); tippt man in ein Eingabefeld, kommt die Bildschirmtastatur. Ein **X oben links** schließt Inventar, Karte und andere Fenster. Im Spiel:
