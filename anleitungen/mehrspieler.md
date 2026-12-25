@@ -95,7 +95,8 @@ Dafür bekommt jeder Server im Weltordner eine eigene `verbund.txt`:
 name: PC
 schluessel: ein-langes-gemeinsames-geheimnis
 partner: Laptop 192.168.178.161:25602
-# optional: port: 25602 (Verbund-Port, Standard Spielport + 2)
+# optional: port: 25602 (Verbund-Port, Standard Spielport + 2;
+#   --verbund-port beim Serverstart geht vor)
 # optional: spieladresse: spiel.example.org:25600 (so erreichen Spieler diesen Server)
 # optional: schiedsrichter: https://<rechner>.ts.net/exogrid/schiedsrichter
 ```

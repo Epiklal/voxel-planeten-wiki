@@ -2,6 +2,8 @@
 
 **Zu einem anderen Himmelskörper fliegen:** F drücken, ihn anschauen, Mausrad hochdrehen und W halten. Vom Mond aus ist die Erde eine Scheibe am Himmel, von Io aus Jupiter. Kurz vor der Ankunft wird automatisch gebremst.
 
+**Zu Sternen und Galaxien fliegen** (Kreativmodus): Ab 1000 km Abstand zu allem wächst das Tempo, solange man zu W auch die Renntaste hält (Strg). Den Stern oder die Galaxie einfach anschauen oder in der Karte als Ziel setzen. Davor bremst man von selbst, und das Sternsystem lädt kurz vor der Ankunft. Von der Erde zu Wolf 359 dauert es so gut 30 Sekunden, nach Andromeda 36. Im Leeren zwischen den Sternen geht das schon ab 10 km Abstand.
+
 **Video:** [Von der Erde zum Mond und zurück](https://www.youtube.com/watch?v=C7xTMTq5w2Y) – zeigt den Flug zwischen Erde und Mond im Spiel.
 
 **Weltall:** Die Schwerkraft wird mit der Entfernung schwächer wie in echt (doppelter Abstand: ein Viertel). Wer hoch über einem Körper das Fliegen ausschaltet, fällt langsam zurück, und weit draußen zieht er kaum noch. Ohne Luft (Weltall, Mond, Merkur …) bremst nichts: Man fliegt weiter, wie man abgesprungen ist. Steuern kann man in der Luft dann nicht, nur ein Jetpack schiebt (W/A/S/D, Leertaste und Shift in alle Richtungen). Im Fallen gibt es keine Höchstgeschwindigkeit mehr, ein Sturz aus dem Weltall ist tödlich. Über der Atmosphäre (auf Körpern ohne Luft ab 1 km Höhe) ist man **schwerelos**: Die Maus dreht frei in alle Richtungen, mit Q und R rollt man. Zurück in der Schwerkraft richtet man sich langsam wieder auf.
