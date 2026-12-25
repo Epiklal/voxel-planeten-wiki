@@ -21,6 +21,7 @@
 | Bergbaumaschine                               | 12 Eisenplatten + 20 Schrauben + 10 Beton                                                                               |
 | Konstruktor                                   | 8 Eisenplatten + 10 Schrauben + 5 Kabel                                                                                 |
 | Monteur                                       | 8 verstärkte Eisenplatten + 4 Rotoren + 10 Kabel                                                                        |
+| Großmonteur                                   | 2 Monteure + 4 modulare Rahmen + 2 Elektromotoren + 20 Kabel                                                            |
 | Kernkraftwerk                                 | 100 Beton + 20 modulare Rahmen + 10 Rotoren + 100 Kabel                                                                 |
 | Wasserpumpe                                   | 10 verstärkte Eisenplatten + 5 Rotoren                                                                                  |
 | 2 Rohre                                       | 1 Eisenplatte + 1 Kupferbarren                                                                                          |

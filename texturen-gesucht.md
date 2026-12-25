@@ -1,6 +1,6 @@
 # Texturen gesucht
 
-Viele Texturen in ExoGrid Industry sind noch mit KI erstellt. Wir wollen sie nach und nach durch gemalte Pixel-Texturen ersetzen und dabei auf die Community hören: Von 2190 Texturen sind noch 2190 mit KI gemacht.
+Viele Texturen in ExoGrid Industry sind noch mit KI erstellt. Wir wollen sie nach und nach durch gemalte Pixel-Texturen ersetzen und dabei auf die Community hören: Von 2195 Texturen sind noch 2195 mit KI gemacht.
 
 ## So machst du mit
 
@@ -893,7 +893,7 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/bloecke/zirkon.png" class="textur" width="48" height="48" alt=""> | `bloecke/zirkon.png` |
 | <img src="bilder/texturen/bloecke/zuckerrohr.png" class="textur" width="48" height="48" alt=""> | `bloecke/zuckerrohr.png` |
 
-## Gegenstände (1301)
+## Gegenstände (1306)
 
 | | Datei |
 |---|---|
@@ -964,6 +964,7 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/items/argon_2018.png" class="textur" width="48" height="48" alt=""> | `items/argon_2018.png` |
 | <img src="bilder/texturen/items/arsen_2033.png" class="textur" width="48" height="48" alt=""> | `items/arsen_2033.png` |
 | <img src="bilder/texturen/items/astat_2085.png" class="textur" width="48" height="48" alt=""> | `items/astat_2085.png` |
+| <img src="bilder/texturen/items/augenimplantat_1375.png" class="textur" width="48" height="48" alt=""> | `items/augenimplantat_1375.png` |
 | <img src="bilder/texturen/items/barium_2056.png" class="textur" width="48" height="48" alt=""> | `items/barium_2056.png` |
 | <img src="bilder/texturen/items/bariumaxt_3449.png" class="textur" width="48" height="48" alt=""> | `items/bariumaxt_3449.png` |
 | <img src="bilder/texturen/items/bariumbeinschutz_3453.png" class="textur" width="48" height="48" alt=""> | `items/bariumbeinschutz_3453.png` |
@@ -980,6 +981,7 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/items/bauplan_plasmakreuzer_1100.png" class="textur" width="48" height="48" alt=""> | `items/bauplan_plasmakreuzer_1100.png` |
 | <img src="bilder/texturen/items/bauplan_rakete_1101.png" class="textur" width="48" height="48" alt=""> | `items/bauplan_rakete_1101.png` |
 | <img src="bilder/texturen/items/bauplan_raumstation_1102.png" class="textur" width="48" height="48" alt=""> | `items/bauplan_raumstation_1102.png` |
+| <img src="bilder/texturen/items/beinimplantat_1376.png" class="textur" width="48" height="48" alt=""> | `items/beinimplantat_1376.png` |
 | <img src="bilder/texturen/items/benzin_1228.png" class="textur" width="48" height="48" alt=""> | `items/benzin_1228.png` |
 | <img src="bilder/texturen/items/benzin_kettensaege_1229.png" class="textur" width="48" height="48" alt=""> | `items/benzin_kettensaege_1229.png` |
 | <img src="bilder/texturen/items/bergbaumaschine_1024.png" class="textur" width="48" height="48" alt=""> | `items/bergbaumaschine_1024.png` |
@@ -1211,6 +1213,7 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/items/elektrumstiefel_4294.png" class="textur" width="48" height="48" alt=""> | `items/elektrumstiefel_4294.png` |
 | <img src="bilder/texturen/items/empfangsschuessel_1268.png" class="textur" width="48" height="48" alt=""> | `items/empfangsschuessel_1268.png` |
 | <img src="bilder/texturen/items/energiekristall_1075.png" class="textur" width="48" height="48" alt=""> | `items/energiekristall_1075.png` |
+| <img src="bilder/texturen/items/energiezelle_1377.png" class="textur" width="48" height="48" alt=""> | `items/energiezelle_1377.png` |
 | <img src="bilder/texturen/items/erbium_2068.png" class="textur" width="48" height="48" alt=""> | `items/erbium_2068.png` |
 | <img src="bilder/texturen/items/erbiumaxt_3545.png" class="textur" width="48" height="48" alt=""> | `items/erbiumaxt_3545.png` |
 | <img src="bilder/texturen/items/erbiumbeinschutz_3549.png" class="textur" width="48" height="48" alt=""> | `items/erbiumbeinschutz_3549.png` |
@@ -1325,6 +1328,7 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/items/grossblock_kern_8_km_1274.png" class="textur" width="48" height="48" alt=""> | `items/grossblock_kern_8_km_1274.png` |
 | <img src="bilder/texturen/items/grossblock_werkzeug_1269.png" class="textur" width="48" height="48" alt=""> | `items/grossblock_werkzeug_1269.png` |
 | <img src="bilder/texturen/items/grosse_frachtdrohne_1259.png" class="textur" width="48" height="48" alt=""> | `items/grosse_frachtdrohne_1259.png` |
+| <img src="bilder/texturen/items/grossmonteur_1374.png" class="textur" width="48" height="48" alt=""> | `items/grossmonteur_1374.png` |
 | <img src="bilder/texturen/items/grossteleskop_1372.png" class="textur" width="48" height="48" alt=""> | `items/grossteleskop_1372.png` |
 | <img src="bilder/texturen/items/gruener_farbstoff_1176.png" class="textur" width="48" height="48" alt=""> | `items/gruener_farbstoff_1176.png` |
 | <img src="bilder/texturen/items/gummi_1044.png" class="textur" width="48" height="48" alt=""> | `items/gummi_1044.png` |
@@ -1976,6 +1980,7 @@ Fenster, Knöpfe, Eingabefelder, Schieberegler und Inventarplätze zeichnet das 
 | <img src="bilder/texturen/items/stickstoff_2007.png" class="textur" width="48" height="48" alt=""> | `items/stickstoff_2007.png` |
 | <img src="bilder/texturen/items/stock_1158.png" class="textur" width="48" height="48" alt=""> | `items/stock_1158.png` |
 | <img src="bilder/texturen/items/stoffrucksack_1298.png" class="textur" width="48" height="48" alt=""> | `items/stoffrucksack_1298.png` |
+| <img src="bilder/texturen/items/strahlenschutz_implantat_1378.png" class="textur" width="48" height="48" alt=""> | `items/strahlenschutz_implantat_1378.png` |
 | <img src="bilder/texturen/items/strommast_1020.png" class="textur" width="48" height="48" alt=""> | `items/strommast_1020.png` |
 | <img src="bilder/texturen/items/strontium_2038.png" class="textur" width="48" height="48" alt=""> | `items/strontium_2038.png` |
 | <img src="bilder/texturen/items/strontiumaxt_3305.png" class="textur" width="48" height="48" alt=""> | `items/strontiumaxt_3305.png` |

@@ -13,5 +13,5 @@
 
 ## Verwendet für
 
-[Drehkranz](../bloecke/drehkranz.md), [Scharnier](../bloecke/scharnier.md)
+[Drehkranz](../bloecke/drehkranz.md), [Scharnier](../bloecke/scharnier.md), [Großmonteur](../gegenstaende/grossmonteur.md), [Beinimplantat](../gegenstaende/beinimplantat.md)
 

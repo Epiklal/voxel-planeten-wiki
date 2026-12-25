@@ -1,8 +1,8 @@
 # Alle Gegenstände
 
-815 Stück, sortiert wie im Inventar.
+820 Stück, sortiert wie im Inventar.
 
-## Fabrik (22)
+## Fabrik (23)
 
 | | Name |
 |---|---|
@@ -28,6 +28,7 @@
 | ![](bilder/gegenstaende/forschungsreaktor.png) | [Forschungsreaktor](gegenstaende/forschungsreaktor.md) |
 | ![](bilder/gegenstaende/teilchenbeschleuniger.png) | [Teilchenbeschleuniger](gegenstaende/teilchenbeschleuniger.md) |
 | ![](bilder/gegenstaende/materieverdichter.png) | [Materieverdichter](gegenstaende/materieverdichter.md) |
+| ![](bilder/gegenstaende/grossmonteur.png) | [Großmonteur](gegenstaende/grossmonteur.md) |
 
 ## Strom (40)
 
@@ -702,7 +703,7 @@
 | ![](bilder/gegenstaende/kanthalbeinschutz.png) | [Kanthalbeinschutz](gegenstaende/kanthalbeinschutz.md) |
 | ![](bilder/gegenstaende/kanthalstiefel.png) | [Kanthalstiefel](gegenstaende/kanthalstiefel.md) |
 
-## Zutaten (105)
+## Zutaten (109)
 
 | | Name |
 |---|---|
@@ -811,6 +812,10 @@
 | ![](bilder/gegenstaende/rohes_fremdfleisch.png) | [Rohes Fremdfleisch](gegenstaende/rohes_fremdfleisch.md) |
 | ![](bilder/gegenstaende/gebratenes_fremdfleisch.png) | [Gebratenes Fremdfleisch](gegenstaende/gebratenes_fremdfleisch.md) |
 | ![](bilder/gegenstaende/fremdhaut.png) | [Fremdhaut](gegenstaende/fremdhaut.md) |
+| ![](bilder/gegenstaende/augenimplantat.png) | [Augenimplantat](gegenstaende/augenimplantat.md) |
+| ![](bilder/gegenstaende/beinimplantat.png) | [Beinimplantat](gegenstaende/beinimplantat.md) |
+| ![](bilder/gegenstaende/energiezelle.png) | [Energiezelle](gegenstaende/energiezelle.md) |
+| ![](bilder/gegenstaende/strahlenschutz_implantat.png) | [Strahlenschutz-Implantat](gegenstaende/strahlenschutz_implantat.md) |
 
 ## Chemie (35)
 

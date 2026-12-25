@@ -607,6 +607,11 @@ gegenstaende/gebratenes_fremdfleisch.md	Gebratenes Fremdfleisch	Gegenstand
 gegenstaende/fremdhaut.md	Fremdhaut	Gegenstand
 gegenstaende/grossteleskop.md	Großteleskop	Gegenstand
 gegenstaende/fallschirm.md	Fallschirm	Gegenstand
+gegenstaende/grossmonteur.md	Großmonteur	Gegenstand
+gegenstaende/augenimplantat.md	Augenimplantat	Gegenstand
+gegenstaende/beinimplantat.md	Beinimplantat	Gegenstand
+gegenstaende/energiezelle.md	Energiezelle	Gegenstand
+gegenstaende/strahlenschutz_implantat.md	Strahlenschutz-Implantat	Gegenstand
 elemente/wasserstoff.md	Wasserstoff	Element
 elemente/helium.md	Helium	Element
 elemente/lithium.md	Lithium	Element
