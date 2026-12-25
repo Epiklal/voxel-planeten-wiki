@@ -17,5 +17,6 @@
 | Rakete        | 101 t: senkrecht, 9 Triebwerke, Turm aus 90 Tanks, Steuerdüsen, 10 Kreisel, Cockpit oben, Finnen               |
 | Raumstation   | wie die ISS: 61 m Gittergerüst, 8 Solarflügel (192 Solarzellen), Modul mit Schwerkraftkern und Batterien       |
 | Drehring      | Ring mit 20 m Radius, dreht sich so (10 Umdrehungen pro Minute), dass außen Erdschwere herrscht – fürs Weltall |
+| Jäger         | 45 t: 2 Kanonen, 2 Raketenwerfer, Schild, 23 Tanks, 10 Wasserstofftriebwerke nach unten, Landefüße             |
 | Auto          | Geländewagen 4,5 t: 4 gefederte Räder, Verbrennungsmotor mit Tank, Cockpit vorne                               |
 | Motorboot     | Aluminiumboot 3 × 7 m, oben offen, 2 Schiffsschrauben und Ruder hinten, Tank – kommt aufs Wasser               |
