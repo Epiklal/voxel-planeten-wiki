@@ -2,7 +2,7 @@
 
 **Zu einem anderen Himmelskörper fliegen:** F drücken, ihn anschauen, Mausrad hochdrehen und W halten. Vom Mond aus ist die Erde eine Scheibe am Himmel, von Io aus Jupiter. Kurz vor der Ankunft wird automatisch gebremst.
 
-**Zu Sternen und Galaxien fliegen** (Kreativmodus): Ab 1000 km Abstand zu allem wächst das Tempo, solange man zu W auch die Renntaste hält (Strg). Den Stern oder die Galaxie einfach anschauen oder in der Karte als Ziel setzen. Davor bremst man von selbst, und das Sternsystem lädt kurz vor der Ankunft. Von der Erde zu Wolf 359 dauert es so gut 30 Sekunden, nach Andromeda 36. Im Leeren zwischen den Sternen geht das schon ab 10 km Abstand.
+**Zu Sternen und Galaxien fliegen** (Kreativmodus): F, das Mausrad auf mindestens 1 km/s drehen und W mit der Renntaste (Strg) halten. Ab 30 km Abstand zu allem wächst das Tempo, solange man beide hält (ohne Mausrad erst ab 1000 km, damit man in Umlaufbahnen in Ruhe bauen kann). Den Stern oder die Galaxie einfach anschauen oder in der Karte als Ziel setzen. Davor bremst man von selbst, und das Sternsystem lädt kurz vor der Ankunft. Von der Erde zu Wolf 359 dauert es so gut 30 Sekunden, nach Andromeda 36. Im Leeren zwischen den Sternen geht das schon ab 10 km Abstand.
 
 **Video:** [Von der Erde zum Mond und zurück](https://www.youtube.com/watch?v=C7xTMTq5w2Y) – zeigt den Flug zwischen Erde und Mond im Spiel.
 
