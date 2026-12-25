@@ -4,6 +4,13 @@ Blockspiel im echten Sonnensystem: runde Planeten und Monde in echter Größe un
 
 Herunterladen (Beta): **[exogridindustry.com](https://exogridindustry.com)**
 
+[![Spieler an einem Außenposten mit Holzhaus, Weizenfeld und Maschinen](bilder/start/mehrspieler.png)](anleitungen/mehrspieler.md)
+
+[![Fabrik mit Förderbändern im Wald](bilder/start/fabrik.png)](anleitungen/foerderbaender.md)
+[![Raumschiff aus Blöcken über der Erde](bilder/start/schiff.png)](anleitungen/raumschiffe.md)
+[![Saturn mit seinen Ringen](bilder/start/saturn.png)](himmelskoerper/saturn.md)
+[![Berge und Krater auf dem Mars](bilder/start/mars.png)](himmelskoerper/mars.md)
+
 Dieses Wiki wird aus den Daten des Spiels erzeugt – was hier steht, gilt genau so im Spiel. Im Spiel öffnet man es im Hauptmenü oder im Pausemenü (Knopf „Wiki“).
 
 ## Anleitungen
