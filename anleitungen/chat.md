@@ -15,6 +15,7 @@ Jeder Spieler hat einen **Rang**: Spieler, Unterstützer, Moderator oder Admin. 
 | /rang [Spieler]                                    | alle         | Rang anzeigen                                                                      |
 | /regeln                                            | alle         | Spielmodus, Schwierigkeit, was beim Tod passiert                                   |
 | /zeit [query]                                      | alle         | Spielzeit anzeigen (/time)                                                         |
+| /planetenname [Name\|löschen [Planet]]              | alle         | Dem fremden Planeten, bei dem man ist, einen Namen geben (ab Stufe 30, als sein Entdecker); löschen darf ihn auch ein Moderator |
 | /team …                                            | alle         | Teams: gründen, einladen, beitreten, ablehnen, verlassen (auch Taste I)            |
 | /standort [an\|aus]                                | alle         | Standort für alle freigeben (Taste L)                                              |
 | /stumm Spieler [Minuten]                           | Unterstützer | Darf nicht mehr schreiben (Standard 10 Minuten)                                    |
@@ -60,6 +61,7 @@ Die vollständige Liste, wie das Spiel sie kennt (`/hilfe Befehl` zeigt dasselbe
 | /regeln | /rules | alle | Spielmodus, Schwierigkeit, was beim Tod passiert, PvP |
 | /verwarnungen [Spieler] | /warnings | alle | Deine Verwarnungen (Unterstützer und höher: auch die anderer Spieler) |
 | /team [gründen &lt;Name&gt; \| einladen &lt;Spieler&gt; \| beitreten &lt;Name&gt; \| ablehnen \| verlassen \| rauswerfen &lt;Spieler&gt;] | /teams | alle | Teams: Wer im selben Team ist, sieht immer, wo die anderen sind und wo sie gestorben sind |
+| /planetenname [&lt;Name&gt; \| löschen [Planet]] | /planetname | alle | Dem fremden Planeten, bei dem du bist, einen Namen geben: ab Stufe 30, wenn du ihn als Erster entdeckt hast (Moderatoren löschen Namen) |
 | /schiffname &lt;Name&gt; | /shipname | alle | Dein Schiff umbenennen (das du steuerst oder auf dem du stehst) |
 | /station [an\|aus\|bahn\|still\|frei] |  | alle | Dein Schiff zur Raumstation erklären (Andockziel, auf der Karte, Warpziel) – ohne an/aus: umschalten. bahn: kreist fest wie ein Mond, still: steht still im All, frei: fliegt wieder selbst |
 | /bereich 1\|2\|füllen &lt;Block&gt;\|leeren | /area | alle | Bauhilfe auf deinem Schiff: 1 und 2 markieren die Ecken (der Block, auf dem du stehst), füllen setzt den Block überall dazwischen, wo nichts ist (im Überleben aus dem Inventar), leeren räumt aus (Kreativ); höchstens 250 000 Blöcke auf einmal |
